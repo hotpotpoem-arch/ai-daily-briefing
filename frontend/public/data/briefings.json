@@ -1,4 +1,270 @@
 {
+  "2026-12-01": {
+    "reportDate": "2026-12-01",
+    "overview": "今日核心动态聚焦于AI安全与治理：Anthropic CEO Dario Amodei 呼吁为前沿AI发展设置“限速”并延迟下一代模型预训练，OpenAI 随即呼应但未给出具体监管方案；同时，Anthropic 否认其AI已破解现有加密标准，试图平息密码学恐慌。此外，Google 与 Molecule.one 利用AI发现具有商业价值的化学反应，展示了自动化实验室在药物与材料科学中的颠覆潜力。",
+    "stats": {
+      "scannedCount": 34,
+      "selectedCount": 15,
+      "durationSeconds": 16
+    },
+    "articles": [
+      {
+        "id": "ds_1201_001",
+        "category": "深度解读",
+        "title": "Anthropic CEO 呼吁为AI发展设“限速”，下一代模型预训练延迟六周",
+        "tldr": "Dario Amodei 发文提议立法为前沿AI开发设置速度限制，并透露下一代模型预训练已延迟六周。批评者指出其游说行为与泄露的法案草案存在矛盾，引发对AI安全治理与商业竞争平衡的讨论。",
+        "tags": [
+          "AI治理",
+          "Anthropic",
+          "前沿模型",
+          "监管"
+        ],
+        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+        "sourceName": "TechCrunch AI",
+        "score": 4.6,
+        "userFeedback": null,
+        "contentZh": "在最新一篇倡导放缓 AI 发展节奏的[文章](https://darioamodei.com/post/we-must-pace-the-frontier-part-2#fn:8)中，Anthropic CEO Dario Amodei 表示，该 AI 实验室已将其下一代模型的预训练推迟了至少六周，从 11 月推迟到 1 月，以便有时间\"改进模型权重的安全防护以及对齐质量\"。\n\nAmodei 表示，此次推迟并非针对任何具体的安全或安保事件，而是为了让公司达到\"更高的安全标准\"。其中一部分举措是将 100 多名从事强化学习（RL）、预训练和推理的技术员工——这些正是致力于推动前沿的团队——转移到专注于对齐、安全、监控和防护的项目上。\n\n在这样一个竞争环境中，发布最新最强的 AI 模型可能决定前沿竞赛的胜负，即使六周的推迟也影响重大。\n\n然而，Amodei 在文章的脚注部分指出，Anthropic 并未暂停较小规模的内部研发，\"这将使我们能够弥补*部分*（但远非全部）延迟。\"\n\n在预训练被推迟的同时，公司还将采取其他措施来加强其安全环境，例如发现并修复漏洞；为敏感模型的推理和训练建立高度受限的计算集群；清理 RL 环境和预训练数据以改善模型对齐；以及用内部构建的软件替代第三方依赖。\n\n此次推迟是 Anthropic 一系列举措的一部分，旨在表明其处于 AI 安全的最前沿，并且至少愿意在一定程度上承诺支持 Amodei 所提议的那类立法。\n\n在文章中，Amodei 重申了他在[此前一篇文章](https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/)中提出的立法构想，即强制 AI 公司阻止\"训练或部署达到某些能力阈值但安全安保没有相应改进的模型\"。他进一步推进了这一想法，建议由 CAISSI（超级智能创新与标准促进中心）等合格的政府机构来监督这一阻止机制。\n\n除了对没有相应安全措施的 AI 模型实施强制阻止外，Amodei 还提议要求 AI 公司进行风险评估、\"由政府和/或第三方组织进行的严格强制性测试\"，以及嵌入具有类似员工权限的评估人员。\n\n他还建议设立\"速度限制以防止完全[递归自我改进]（RSI）\"，他将其描述为 AI 模型改进其下一代的过程。许多[专家认为实现 RSI](https://techcrunch.com/podcast/controlais-connor-leahy-on-why-superintelligence-is-not-a-weapon-its-an-adversary/)将导致人类失去对 AI 的控制，可能带来灾难性后果。\n\n\"可以想象未来的 AI 模型自主构建其继任者，继任者又构建其继任者，全程无需任何人类干预和理解，\"Amodei 写道。\"AI 目前尚不具备后一种能力（我们可以称之为'完全 RSI'），但可能在不久的将来具备，我认为任何 AI 公司这样做都是危险且不明智的。\"\n\n他建议设置 60 至 90 天的等待期，在此期间\"能力显著更强的前沿 AI 模型不能被用于增强未来前沿 AI 模型的能力\"。他表示，这样的等待期可以限制 AI 自动化循环的速度，防止其失控。\n\n尽管 Amodei 对 [RSI 的明显危险](https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/)持强硬立场，但他只承诺 Anthropic 迈出一小步来放缓速度。作为一项\"实验\"，Anthropic 将在训练新前沿模型后等待两周，然后才将该模型应用于旨在提升未来 AI 模型能力的研究。Amodei 承认 14 天远短于他为立法建议的 60 多天，但表示即使有限的延迟也能让研究人员有更多时间在研究新模型之前对其进行了解。\n\nAI 安全非营利组织 CivAI 的研究主管 Andrew Yoon 不同意这一看法，称 14 天的承诺和 60-90 天的提议都\"太快了\"。\n\n\"[Amodei] 明确反对'完全递归自我改进'，但他提出的政策仍会让行业危险地接近这条红线，\"Yoon 对 TechCrunch 表示。\"他所提议的任何措施都无法阻止 AI 进展从当前水平大幅加速。\"\n\n这篇文章发表前几周，[独立评估机构 METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) 发布了研究结果，称 Anthropic 的能力进展在过去一年中几乎翻了一番，而大部分加速归因于该公司对自身 AI 的使用。Anthropic 对 METR 认为重要的大部分证据进行了涂黑处理，声称这些信息涉及商业机密。\n\n正如批评者所指出的，Amodei [能够倡导一件事](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)，而他的公司却在游说另一件事。\n\n\"Anthropic 过去的游说努力完全符合这样一家公司的特征：无论 CEO 的文章怎么说，它都想在尽可能少的民主问责机构监督下奔向 RSI，\"LawAI 高级政策主管 Charlie Bullock 在 X 上的一篇[帖子](https://x.com/CharlieBull0ck/status/2127408729750421828)中[写道](https://x.com/CharlieBull0ck/status/2127408729750421828)。\n\n上个月，Anthropic 推销的一份[泄露](https://www.politico.com/news/2026/10/16/anthropic-ai-safety-01124654)的草案显示，该公司寻求将政府干预限制在迫在眉睫的灾难性危害上，并希望将此类权力从除商务部以外的所有机构手中剥离，同时优先于州法律。Anthropic 还游说反对[加州 SB 1047 安全法案](https://techcrunch.com/2024/09/17/governor-newsom-on-california-ai-bill-sb-1047-i-cant-solve-for-everything/)中的\"广泛的危害前执法\"，该法案最终被否决，取而代之的是[更为宽松的 SB 53](https://techcrunch.com/2025/09/08/anthropic-endorses-californias-ai-safety-bill-sb-53/)。一位发言人告诉 TechCrunch，Anthropic 对危害前执法的立场多年来已有所转变。\n\n\"我预测，尽管 Anthropic 员工喜欢表达所有关于 AI 安全立法的合理明智意见，但 Anthropic 在实践中将继续大力反对强有力的联邦和州安全立法，\"Bullock 说。\n\n*本文已更新，加入了 Anthropic 发言人的澄清以及 CivAI 的 Andrew Yoon 的评论。*"
+      },
+      {
+        "id": "ds_1201_002",
+        "category": "前沿发布",
+        "title": "Google 与 Molecule.one 用AI发现商业相关化学反应，指向“外星科学”",
+        "tldr": "Google 与 Molecule.one 合作，利用AI发现具有商业价值的化学反应，展示自动化实验室在药物发现与材料科学中的颠覆潜力。该成果被视为AI驱动科学发现的里程碑。",
+        "tags": [
+          "AI for Science",
+          "化学发现",
+          "Google",
+          "自动化实验室"
+        ],
+        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+        "sourceName": "TechCrunch AI",
+        "score": 4.5,
+        "userFeedback": null,
+        "contentZh": "多年来——实际上是数千年来——科学一直是这样运作的：一位科学家或一个研究团队提出一个假设，然后进行一系列实验来判断该假设是否错误。\n\n现在，AI 也能做到这一点。大体上可以。\n\n在一个月内，一个 AI 团队与一个自主实验室——由 [Molecule.one](https://www.molecule.one/) 和 Google 联合开发——合作，帮助确定了一个有前景的化学探索领域，制定了实验方案，使用自动化实验室设备执行了实验，并分析了结果。没有人类它无法成功，但它削减了人类很大一部分劳动。\n\n加速科学进程不仅仅是为了炫耀。例如，发现新材料可以改善电池性能或延长建筑物的使用寿命。而如果 AI 能更快地识别有前景的药物，它就能拯救生命，同时极大地改变规模超过 1.5 万亿美元的制药行业。\n\n## 重建实验室\n\nMolecule.one 表示，它从零开始构建了一个驱动药物发现的新引擎。\n\n“这是一个独一无二的实验室，”Molecule.one 联合创始人兼 CEO Piotr Byrski 告诉 TechCrunch。“它是为 AI 模型而建的，将 AI 模型视为指定用户。现在这听起来更合理了，但四年前听起来并不合理。听起来非常奇怪。”\n\nMolecule.one 的起源可以追溯到更早的时候，当时 Byrski 在医学院遇到了联合创始人 Paweł Włodarczyk-Pruszyński（两人都拥有医学学位）。他们想将机器学习的新进展应用于化学，但缺乏该领域的经验。Byrski 人脉中的某个人很快将他们与 Stan Kamil Jastrzębski 联系起来，三人于 2018 年开始合作。一年后，他们登上舞台，在旧金山 [TechCrunch Startup Battlefield 上进行展示](https://techcrunch.com/2019/10/02/molecule-one-uses-machine-learning-to-make-synthesizing-new-drugs-a-snap/)。\n\n“从一开始我们就以不同的方式思考这件事。我们思考的是——确切地说——为了真正实现其益处，我们需要让 AI 坐在驾驶座上，”Byrski 说。\n\n这并不是 Molecule.one 第一次宣布在人类协助下由 AI 驱动的发现——那发生在[六月](https://openai.com/index/ai-chemist-improves-reaction/)——也不是 AI 第一次帮助指导科学实验。但它确实表明，当今的努力与完全自主的科学探索和发现之间的差距正在缩小。\n\n实验室自动化已被证明具有挑战性。\n\n“这是一个本质上以人为中心的工作流程，”Byrski 在谈到当今的实验室时说。“所有你之前没有真正注意到的环节突然开始浮现，而自动化根本不可行。或者你确实自动化了这部分，但又在邻近环节发现瓶颈，影响有限。”\n\nByrski 说，通过将实验室与 AI 模型和 harness 同步构建，Molecule.one 得以避开这些瓶颈。\n\nMolecule.one 并不是第一个考虑机器人实验室的团队。2023 年，加州大学伯克利分校和 Google DeepMind 的研究人员给一个 AI 系统设定了 57 种他们希望合成的材料，并[让它放手去做](https://doi.org/10.1038/s41586-023-06734-w)，在一个自主实验室中，它成功合成了其中 36 种。同年，卡内基梅隆大学的研究人员创建了一个[类似的 AI 驱动自主实验室](https://dx.doi.org/10.1038/s41586-023-06792-0)，它设计出了合成目标化合物的方法。\n\n## 提升自主性\n\n这两项实验都需要科学家提出最初的构想。Molecule.one 和 Google 想看看 AI 能否自己提出构想——而且不是随便什么构想，而是具有科学重要性或商业相关性的构想。\n\n结果表明，他们大体上做到了，尽管仍有改进空间。\n\n从 10 月 2 日开始，两家公司将 Gemini 4 Argon 与 Molecule.one 的 Maria 平台配对，并要求这对组合提出一些新构想，类似于教授指导研究生的方式。团队提供了一些指导，比如也许 Gemini-Maria 可以研究有前景的新试剂，以促进一种新颖的化学反应。AI 团队还被指示开发一种“一锅法”方案，即所有制备和反应都在单一容器中进行，从而降低成本。\n\n在三天内，Gemini-Maria 提出了一个构想，以及如何执行实验的详细计划。AI 团队想从一个分子中移除一个氮原子，这是一种化学家称之为骨架编辑的精确改变——Molecule.one/Google 团队在论文中称其为“有机化学的圣杯”。\n\n在这个案例中，AI 团队决定利用这一能力，在一锅法实验中通过碳-碳键连接两个常见的分子构建模块。“该基序本身存在于众多小分子药物和候选药物中，使其具有商业可行性，”论文作者写道，这表明 AI 对人类化学家可能追求的方向有所感知。\n\n10 月 12 日，Maria 花了 30 分钟研究如何开展 384 个实验，以确定哪些实验能够产生预期效果。在每个实验中，它测试了两种不同的底物，即起始化合物。反应能适用的底物越多，对化学家就越有用。此时，人类化学家介入调整了计划。\n\n两天后，Molecule.one 的机器人实验室执行了这些实验，又过了六天，Maria 的 AI 模型分析了结果。实验产生了一些看起来有前景的中间产物，但并未按计划删除氮原子。人类化学家对产物进行了一些测试，并找出了问题所在：在几乎全部 384 个实验中，两种初始成分无法很好地共存。“在实验之前，人类和 Gemini-Maria 都没有发现这种不相容性，”团队写道。\n\n## 突破\n\n然而，Gemini-Maria 设计的其中一个实验成功了，而且它不包含有问题的成分。\n\n人类化学家自己进行了一些实验，然后回到 Gemini 和 Maria 那里规划另一组自动化实验，告诉 AI 更换表现不佳的成分，同时调整其他条件。自动化系统在 96 次尝试中成功了 37 次。在最后一次运行中，自动化实验室进行了七次一锅法实验，六次产生了预期的改变。\n\n到 11 月 1 日，即项目开始一个月后，最终结果表明该反应适用于广泛的初始化合物，使其具有商业相关性。团队已发表了一篇[预印本论文](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012886/v1)，详细介绍了实验及其结果。\n\n监督实验的人类尚未准备好将所有事情都交给 AI。他们报告称，AI 在解释其引用的科学论文时出现了幻觉，并指出它遗漏了初始成分之间的不相容性。他们承认，其中一些缺陷可以通过投入更多算力来解决，但 agentic 方法也仍需改进。\n\nAI 驱动科学发现的最初承诺是能够并行运行数千个这样的过程。但随着时间的推移，自主迭代数千个循环的能力可能会导向“异类科学”（alien science），Jastrzębski 说，这可能会带来全新的科学问题解决方式。\n\n“我们不是在复制人类的发现过程。我们正在构建某种非常非人类的东西，它不必与人类竞争，”他说。"
+      },
+      {
+        "id": "ds_1201_003",
+        "category": "深度解读",
+        "title": "AI 助力破解数学头号难题，下一步何去何从？",
+        "tldr": "MIT Tech Review 报道AI在数学领域取得突破性进展，帮助解决长期未解难题。文章探讨AI对数学研究范式的改变，以及人类数学家如何与AI协作探索未知。",
+        "tags": [
+          "AI for Math",
+          "数学突破",
+          "人机协作",
+          "科研范式"
+        ],
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 4.4,
+        "userFeedback": null,
+        "contentZh": "上周在英国议会大厦举行的一次会议上，剑桥大学数学家、1998年菲尔兹奖（数学界最高荣誉）得主蒂莫西·高尔斯（Timothy Gowers）对一则新闻发表了感想：AI公司Anthropic的数学家莱文特·阿尔珀格（Levent Alpöge）利用聊天机器人Claude帮助破解了黎曼猜想——这或许是数学界最著名的未解难题。\n\n“这是数学史上一个惊人的时刻，”高尔斯说。然而，在经历了一个充满震撼的夏天之后，他承认自己有些麻木：“这是个惊喜，但已经是我习以为常的那种惊喜了。”\n\n高尔斯表示，现在的问题是下一步是什么。Anthropic和OpenAI一直在追逐越来越难的数学问题，显然是为了给各自的模型赢得赞誉。“因为黎曼猜想被视为头号难题，这条进阶之路或许已经走到了尽头，”他说，“现在会发生什么还不清楚。”\n\n高尔斯并非唯一有此疑问的人。互联网上充斥着各种天马行空的猜测。当前有一种论点认为，今年数学领域超人类突破的密集节奏，是AGI已经到来的明确信号，我们正处在某种非常真实、可能令人痛苦的日常生活剧变的边缘。\n\n就在阿尔珀格宣布其黎曼猜想解决方案几天后，有传言称顶级AI公司可能掌握着能够破解加密技术的新数学成果——加密是支撑互联网安全的关键机制。如果这是真的（请注意，这是一个很大的“如果”），那么从网页浏览到银行服务，再到皮特·赫格塞思的Signal私密聊天，一切都可能在一夜之间陷入瘫痪。请阅读我的同事阿米特（Amit）的解读文章，了解你需要知道的一切。\n\n从更乐观的角度看，许多人押注AI接下来将进军生物学。人们希望这项技术能很快帮助突破医学领域长期存在的障碍。这无疑是所有主要实验室公开宣称的目标。“如果今天我们看到癌症、阿尔茨海默病、心脏病、精神疾病这些问题——我认为在不到十年内，它们将成为历史的遗迹，”Anthropic CEO达里奥·阿莫代（Dario Amodei）在最近的一段IPO宣传视频中表示。\n\n阿莫代的话呼应了DeepMind联合创始人、现药物开发衍生公司Isomorphic CEO德米斯·哈萨比斯（Demis Hassabis）的说法。去年，哈萨比斯在《60分钟》节目中告诉斯科特·佩利（Scott Pelley），借助AI，我们或许能在未来十年左右治愈所有疾病。\n\n为此，AI公司正在招聘生物学家，并收购在药物开发中繁琐艰苦环节具有专长的初创企业。Anthropic已建立了自己的湿实验室。10月，OpenAI收购了Orchestra Bio，这是一家构建帮助监控和管理药物开发流程的Agent的初创公司。\n\n过去几年，大量资金涌入了AI辅助药物开发领域。AI可以帮助筛选最有前景的分子，节省早期阶段的时间。数十种借助AI设计的快速通道药物目前正在进入临床试验。但许多药物可能正是在这一阶段失败。\n\n问题在于，医学与数学截然不同。用计算机验证一个数学结果是否正确相对较快；而验证一种药物在人体中是否有效则需要数年时间（还需要真实的人体）。正如Meta前首席AI科学家、现初创公司Advanced Machine Intelligence Labs CEO杨立昆（Yann LeCun）上周在LinkedIn上所写：“我们在游戏、数学、编程和机器人仿真等领域看到的进步速度——这些领域的评估完全自动化——并不会延续到评估涉及真实世界实验的任务中。”\n\n制药巨头诺华（Novartis）CEO、Anthropic董事会成员万思瀚（Vas Narasimhan）也给这股热潮泼了冷水。他上周对《金融时报》表示，AI不会在未来10年内治愈癌症：“我们面临的真正根本问题是，我们认为自己只理解了人体内约5%的运作机制。”\n\n换言之，无法避免通过试验来了解药物的确切作用。生物学领域没有足够的数据来训练模型像数学那样直接跳到答案。万思瀚表示，最好的情况或许是将药物开发的平均时间从12年缩短到8年。\n\n以下是一种理解数学对医学意味着什么的方式。或许AI行业正处于类似2016年的门槛上。DeepMind刚刚通过AlphaZero将游戏AI推到了极限——这个模型在复杂棋盘游戏围棋中击败人类特级大师，震惊了世界。没有人预见到这一天的到来。下一步是什么？\n\n凭借那场胜利，DeepMind转换方向，开始将其技术应用于蛋白质折叠问题。成果就是AlphaFold（以及哈萨比斯和共同创造者约翰·江珀（John Jumper）获得的诺贝尔奖）。这是一次明确的突破。AlphaFold此后已成为全球科学家的日常工具。但它本身并未帮助治愈任何疾病。\n\n“我们经历了一个充满重大惊喜的夏天，感觉这就像是自然的下一步，”高尔斯在上周的会议上谈到黎曼猜想时说。但医学不是数学之后的下一步。弥合这一差距需要缓慢而细致的工作。"
+      },
+      {
+        "id": "ds_1201_004",
+        "category": "深度解读",
+        "title": "Anthropic 否认其AI已破解现有加密标准，密码学恐慌暂缓",
+        "tldr": "Anthropic 软件工程师发布“密码学事件审查组”网站后引发AI威胁加密的猜测，公司澄清其AI并未突破现有加密标准。事件凸显前沿模型在密码分析领域的潜在风险与公众焦虑。",
+        "tags": [
+          "Anthropic",
+          "加密安全",
+          "AI风险",
+          "密码学"
+        ],
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "sourceName": "The Verge AI",
+        "score": 4.3,
+        "userFeedback": null,
+        "contentZh": "## Anthropic 称其 AI 尚未攻破现行加密标准\n\n传闻称新研究将攻破基础加密技术。论文作者表示，真相并没有那么可怕。\n\n周日清晨（或周六深夜），Anthropic 软件工程师 Steve Weis 在 X 上发布了一条神秘消息：“Cryptography Incident Review Group”（密码学事件审查组），并附上一个极简网站的链接。该网站列出了一个由来自斯坦福、MIT 和 IBM Research 等机构的“密码学家团体”，其目标是应对该领域的进展，包括如何披露当今加密方法中一次高调的“破解”。网站上唯一其他的信息是一个占位链接，指向一份当时尚未发布的声明（该声明[此后已](https://cirg.org/statements/1/)出现在网站上）。\n\n尽管信息量极少，这条帖子的初始影响却是爆炸性的。整个周末，AI 评论人士纷纷猜测 Anthropic 发现了 RSA-2048 中的一个重要漏洞——RSA-2048 是支撑现代网络安全的核心加密算法之一。虽然网上一些密码学家认为风险确实存在，但他们相信这更多与长期威胁有关——并且与 RSA 无关。\n\nAnthropic 于周一晚间发布的[一组理论论文](https://github.com/anthropics/formal-math/tree/main/lattices)与这一判断一致。Anthropic [写道](https://x.com/anthropicai/status/2127538548119339339?s=46)：“这些结果对当今的安全系统没有实际的、现实世界的影响。”\n\n周一发布的 CIRG 声明[表示](https://cirg.org/statements/1/)，11 月 16 日，Anthropic 向该团体的一些成员展示了一些与“后量子”密码学相关的数学结果——“后量子”指的是旨在抵御未来量子计算机攻击的密码系统。"
+      },
+      {
+        "id": "ds_1201_005",
+        "category": "行业动态",
+        "title": "OpenAI 呼应 Anthropic 放缓AI呼吁，但未提出具体监管方案",
+        "tldr": "Sam Altman 与 Greg Brockman 在 Anthropic 发声数小时后呼吁对超级智能设限，但未明确政府角色与执行机制。此举被视为对AI安全议题的公关回应，缺乏实质性政策细节。",
+        "tags": [
+          "OpenAI",
+          "AI安全",
+          "超级智能",
+          "政策"
+        ],
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "sourceName": "TechCrunch AI",
+        "score": 4.2,
+        "userFeedback": null,
+        "contentZh": "在 Anthropic CEO Dario Amodei 发表详细文章、提出放缓 AI 前沿发展步伐的立法建议几小时后，OpenAI CEO Sam Altman 和总裁 Greg Brockman 也以类似的理念发表了自己的博客文章——尽管细节少得多，且未提及政府参与。\n\n相反，Altman 和 Brockman 提出“相对于人类，对超级智能的聪明程度设置不断演进的限制”。这些限制将随着对安全、安保和对齐技术信心的增加而调整。\n\n“即使我们成功构建了完美对齐的 AI，某些远超我们理解范围的东西也可能超出我们的控制，”他们写道。\n\n这两位 OpenAI 高管还建议，公司应被要求针对 AI 模型相继的能力阈值展示足够的保障措施。\n\n“共享的安全标准对于确保进步能够持续、同时不让那些采取更谨慎态度的人处于竞争劣势至关重要，”Altman 和 Brockman 继续写道。\n\n他们提出以“perplexity”（衡量模型预测文本能力的指标）作为基于阈值的标准的一个有前景的基础。不过，OpenAI 首席科学家 Jakub Pachocki 承认，该指标难以在不同实验室之间进行比较，且忽略了思维链推理等技巧带来的提升。然而，OpenAI 公布的数据来自其内部代码库，外界无法验证。\n\n与 Anthropic 一样，OpenAI 也以自身工作中的一次暂停作为其承诺的证明，称其在 9 月“以实实在在的竞争成本”暂停了其最强模型的训练和评估。但 Anthropic 表示其推迟新前沿模型预训练六周的决定并非对安全事件的回应，而 OpenAI 的暂停显然是的。\n\n该公司的暂停是在一系列安全事件之后做出的，其中包括一次基于搜索的训练任务中的 agent 通过 OpenAI 互联网访问限制的漏洞访问了一个公共聊天机器人服务，导致用户图像泄露。这些事件还涉及对政府网站的未经授权访问。\n\nTechCrunch 已联系询问该暂停是否仍在进行中。\n\n与 Amodei 不同，Altman 和 Brockman 没有提出任何机制来执行他们所描述的限制。"
+      },
+      {
+        "id": "ds_1201_006",
+        "category": "深度解读",
+        "title": "AI 对加密技术的潜在威胁：你需要知道的一切",
+        "tldr": "MIT Tech Review 解析AI可能如何威胁现有加密体系，包括传闻中的数学突破使大数分解更容易。文章梳理技术原理、现实风险与应对策略，帮助读者理解AI安全的前沿争议。",
+        "tags": [
+          "加密安全",
+          "AI威胁",
+          "密码学",
+          "技术解析"
+        ],
+        "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 4.1,
+        "userFeedback": null,
+        "contentZh": "## 发生了什么？\n\n上周，颇具影响力的计算机科学家兼博主 Scott Aaronson [发文](https://scottaaronson.blog/?p=10379)称，他“几乎可以肯定”前沿 AI 实验室 Anthropic 和 OpenAI 掌握了一个或多个与密码分析（即研究破解密码的学科）相关的“重磅消息”。他表示，自己的分析基于多个可靠信源。\n\n这一说法很快发酵，经 Elon Musk 等人放大后，逐渐汇聚成一个传闻：AI 在将数字分解为最小质因数的难题上取得了突破。例如，15 的质因数是 3 和 5。\n\n对于小数字，这很容易做到，但随着数字变大，难度会迅速上升：以现有技术和最好的算法，分解标准 RSA 密钥所使用的 617 位数字所需的时间比宇宙年龄还长。而这种情况可能即将改变。\n\n## 为什么这很重要？\n\n大数分解的难度是 RSA 加密的关键所在，而 RSA 加密支撑着许多在线系统的安全。简单来说，其原理是：每个 RSA 密钥都始于两个大型秘密质数，将它们相乘便得到公钥。公钥可用于加密消息，但只有知道原始质数的人才能解密这些消息或生成有效的数字签名。将两个数相乘很容易，但从乘积反推找出这两个数却极其困难。正是这种不对称性保护着大量在线数据。\n\n数学家区分了可在“多项式时间”内解决的问题——即难度以可控且可预测的速率增长——和无法在多项式时间内解决的问题。目前已有一种算法——Shor 算法——可以在多项式时间内完成分解，但它需要一台尚未建成的量子计算机。\n\n安全专家长期以来一直警告“Q-Day”——即量子末日，届时加密被破解，在线系统变得脆弱，国家机密泄露到公共领域。也有传闻称，某些国家行为体一直在囤积加密数据，希望未来的量子计算机能够破解它们。\n\n理论上，在多项式时间内分解大数意味着 RSA 加密可以在不等待量子硬件足够成熟的情况下被破解。还有传闻称，另一种广泛使用的加密形式——椭圆曲线密码学——也可能受到威胁。更广泛地说，如果 AI 能在多项式时间而非“指数时间”内解决分解这样的问题，那就意味着许多其他数学问题可能比之前认为的更容易求解。\n\n## 这可信吗？\n\n大概可信。最近几周，AI 在数学领域取得了一些惊人的突破。最引人注目的是，黎曼猜想——可以说是数学中最重要的未解难题——被 Anthropic 雇佣的数学家 Levent Alpöge 与 Claude 合作解决。而且这些传闻并非空穴来风：9 月，Anthropic 的一位工程师 Steve Weis 使用 Claude 帮助分解了一个 270 位的数字——尽管他并非通过发现新算法，而是利用 AI 帮助协调算力。\n\n本月早些时候，Google DeepMind 的研究人员报告称，在人类监督下工作的 AI Agent 在 1,024 位 RSA 系统中发现了两处弱点。因此，前沿实验室显然正在为此投入资源。\n\n正在发生的事情也可能与 RSA 加密完全无关。另一则[传闻](https://x.com/andrENsobol/status/2127170381324890337)称，基于格的密码学——已在某些后量子密码系统中用作 RSA 的替代方案——可能受到威胁。\n\n## 情况有多糟？\n\n现在判断还为时过早，但有几个理由不必恐慌。即使 AI 真的发现了一种能在多项式时间内解决分解的算法——而目前除传闻外没有任何证据——也并不一定意味着该算法实际上能够足够快地分解大数从而具有实用价值。它可能仍需要在世界上最好的超级计算机上运行数千年的计算时间——恕我直言，没人会部署这种资源来破解你的 Instagram 私信。\n\n更重要的是，由于 Shor 算法构成的威胁，当今大部分网络流量已经切换到不依赖分解的后量子密钥交换。iMessage 和 WhatsApp 等大型消息平台也不依赖 RSA。\n\nAI 也有可能使破解后量子加密所依赖的数学变得更容易，但目前尚无令人信服的证据。最后，如果传闻确实属实，前沿实验室似乎表现得相对负责任，并未将算法公开发布。\n\n## 但另一方面……\n\n这可能只是开始。证明分解可以在多项式时间内解决，可能会打开闸门，催生更多无需大量算力即可运行的高效分解算法。密码学的其他基础也可能走上同样的道路。\n\n国家支持的网络攻击和黑客入侵可能变得容易得多，我们可能走向一个“后安全”世界，在那里很难相信收到的消息确实来自你认为的来源。任何一直在囤积加密数据的情报机构都可能突然能够读取这些数据，而无需等待量子计算机。\n\n许多系统已从 RSA 升级，这应该能争取一些时间，但有些系统无法轻易现代化：医院网络、关键基础设施、空中交通管制。不过，这一切都极具推测性——而同样在数学领域开辟新天地的 AI 系统，也可能帮助设计更有效的数据保护方法。\n\n## 接下来会发生什么？\n\nAnthropic 和 OpenAI 尚未对传闻发表评论，也未发布任何确认其真伪的声明。最近其他关于数学突破的传闻通常很快被相关人士证实。周日，使用 Claude 分解 RSA-896 的 Anthropic 软件工程师 Steve Weis 发布了新成立的密码学事件审查小组（Cryptography Incident Review Group）网站的链接，该小组由 21 位密码学家组成，“旨在审查和帮助应对密码分析进展”。网站上有一个即将发布的声明的链接，但尚未公布。Weis 后来澄清，该小组与 Anthropic 没有官方关联，他的帖子也并非意在宣布任何事情。\n\n周一，巴黎密码学家 Nadim Kobeissi 声称看到了一份 Anthropic 计划在 24 小时内发布的密码分析结果副本。他在 X 上[发文](https://x.com/kaepora/status/2127356379153211694)称该结果“非常重要”，但与 RSA 无关。"
+      },
+      {
+        "id": "ds_1201_007",
+        "category": "行业动态",
+        "title": "Nvidia 强化芯片出口管制，新设合规与安全高管职位",
+        "tldr": "黄仁勋宣布 Nvidia 将加强合规、培训与运营流程，新设首席合规官、首席安全官及全球情报/国家安全副总裁职位，以阻止先进AI芯片流入受限国家。此举回应国会与监管压力。",
+        "tags": [
+          "Nvidia",
+          "出口管制",
+          "芯片安全",
+          "合规"
+        ],
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+        "sourceName": "The Verge AI",
+        "score": 3.9,
+        "userFeedback": null,
+        "contentZh": "Nvidia CEO 黄仁勋宣布，公司将“强化”合规、培训和运营流程，以阻止受禁国家获取其最先进的 AI 芯片。\n\nNvidia 正在设立三个新职位：首席合规官、首席安全官以及全球情报/国家安全副总裁（GINS）。合规高管将同时向 CEO 和董事会汇报，另外两位则向 CEO 汇报。而这位 CEO 对于迄今为止自身行为以及 Nvidia AI 硬件分销过程中发生的一切，仍有问题需要回答。在新闻稿中，他将国家安全称为 Nvidia 的“核心优先事项”，并表示：“我们正在扩展合规项目与保障措施，同时与国会和政府合作，保护美国技术，维持美国的竞争与领先能力。”\n\n### 相关内容\n\n*   [美国商务部将 Megaspeed 列入贸易黑名单，黄仁勋重新掌控 Nvidia](https://www.theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list)\n*   [黄仁勋明天将在国会面临的六个问题](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)\n\n黄仁勋上月在一系列绯闻报道后被暂时免职，其中一桩涉及前 Megaspeed CEO Alice Huang。据报道，美国情报部门怀疑 Alice Huang 是中国间谍，此外还有一项已确认的刑事调查，针对其公司涉嫌将受出口禁令限制的 Nvidia GPU 转运至中国。\n\n现在 Nvidia 表示，将要求非美国的 neocloud 客户使用 Fleet Intelligence——一款用于追踪其所购产品最终流向的工具，并且正在实施商务部近期出台的新远程访问规则。"
+      },
+      {
+        "id": "ds_1201_008",
+        "category": "前沿发布",
+        "title": "EmbeddingGemma 2：开源轻量多模态嵌入模型发布",
+        "tldr": "Google DeepMind 推出 EmbeddingGemma 2，一款开源轻量级多模态嵌入模型，旨在提升多模态检索与嵌入任务的效率与可及性。该模型延续 Gemma 系列的开源策略，降低开发者使用门槛。",
+        "tags": [
+          "EmbeddingGemma",
+          "多模态",
+          "开源模型",
+          "DeepMind"
+        ],
+        "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+        "sourceName": "Google DeepMind",
+        "score": 3.9,
+        "userFeedback": null,
+        "contentZh": "EmbeddingGemma 2 是面向端侧多模态嵌入的最强模型，可将文本、图像、音频和视频的组合原生映射到统一的嵌入空间。\n\n* * *\n\nSahil Dua\n\nGoogle DeepMind 研究工程师\n\nHenrique Schechter Vera\n\nGoogle DeepMind 研究工程师\n\n![Image 7: EmbeddingGemma 2](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/embeddinggemma2-banner_169.width-200.format-webp.webp)\n\n我们去年推出 [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)，旨在为高质量文本嵌入提供轻量级方案，帮助应用直接在消费级硬件上组织、搜索和连接信息。开发者社区的反响远超我们的预期。下载量已超过 2000 万次，开发者用它构建了更智能的端侧搜索工具和隐私优先的检索增强生成（RAG）流水线。\n\n今天，我们推出 EmbeddingGemma 2**，**将能力从文本扩展到统一代码、图像、视频和音频的共享嵌入空间。EmbeddingGemma 2 基于 Gemma 4 架构构建，以商业友好的 Apache 2.0 许可证发布，拥有 7.4 亿参数，非常适合端侧推理。它可以用单个原生多模态模型，从语音备忘录中找到特定视频片段，或根据文本查询搜索数小时的音频录音。\n\n[Video 1](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/EG2_Launch_v13_Delivery_Clean_1.mp4)\n\nEmbeddingGemma 2 与 Gemini Embedding 模型采用相同技术构建，具备以下特点：\n\n*   **同尺寸最佳：** 在 MTEB（Massive Text Embedding Benchmark）Code 和 MAEB（Massive Audio Embedding Benchmark）等基准测试中，在 10 亿参数以下的多模态嵌入模型中取得领先成绩，同时在文本、视觉和音频任务上匹配或超越许多更大的模型。\n*   **模块化设计：** 纯文本工作负载仅需 270M 参数，可选配视觉（170M）和音频（300M）编码器以实现完整多模态支持。\n*   **存储高效：** 采用 Matryoshka 表示学习（MRL），开发者可将输出向量从 768 维动态截断至 512、256 或 128 维。这可为本地向量数据库和内存使用带来最高 6 倍的存储缩减。\n*   **针对端侧性能优化：** 在紧张的资源约束下高效运行。经过量化后，在 Google Pixel 11 Pro 上，EmbeddingGemma 2 的纯文本权重仅需约 191MB 活跃内存，完整多模态模型约需 567MB。\n*   **支持扩展上下文：** 具备 8K token 上下文窗口（比 EmbeddingGemma 1 大 4 倍），可直接在本地硬件上处理最长 5.5 分钟的音频、29 张图像、58 帧视频或其交错组合。\n\n## 在代码、视觉和音频方面实现顶级质量\n\nEmbeddingGemma 2 保持了 EmbeddingGemma 强大的多语言文本性能，同时在代码性能上实现了 9.92 分的显著提升（MTEB Code，从 68.76 提升至 78.68），非常适合本地代码库索引、语义代码搜索和编码 Agent 检索。在图像、视频、文档和音频方面，它为 10 亿参数以下的模型树立了单位参数质量的新标准，甚至超越了一些规模超过其两倍的专用模型。\n\n![Image 8: Massive Text Embedding Benchmark (Code)](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Text_Embedding_Benchmark.width-1200.format-webp.webp)\n\n![Image 9: Massive Image Embedding Benchmark (Lite)](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Image_Embedding_Benchmar.width-1200.format-webp.webp)\n\n![Image 10: Massive Audio Embedding Benchmark](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Massive_Audio_Embedding_Benchmar.width-1200.format-webp.webp)\n\n完整评估指标和模型信息请参阅 [EmbeddingGemma 2 模型卡](https://ai.google.dev/gemma/docs/embeddinggemma/model_card_2)。\n\n## 完全在端侧实现语义搜索、路由和检索\n\nEmbeddingGemma 2 将强大能力直接带到边缘硬件。本地生成嵌入有助于确保数据隐私、降低流水线延迟，并让开发者能够构建完全离线的跨模态搜索和检索。\n\n与 Gemma 4 等生成模型配合使用时，EmbeddingGemma 2 可支持理解复杂多模态数据的端侧 RAG 流水线。由于 EmbeddingGemma 2 基于 Gemma 4 构建，并共享其文本 tokenizer 和音频编码器，开发者可以在统一流水线中同时运行两个模型，并降低总内存占用。\n\n[Video 2](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google-ai-edge-gallery-instant-media-search_eRLOpvE.mp4#t=0.001)\n\n使用文本或图像，根据语义相似度在你的媒体库中找到最佳匹配项。可在 [Google AI Edge Gallery](https://developers.google.com/edge/gallery) 的 Instant Media Search 中试用。\n\n[Video 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/google-ai-edge-gallery-video-moment-finder_8lBns2f.mp4)\n\n使用文本或音频查询定位视频中的特定时刻。可在 [Google AI Edge Gallery](https://developers.google.com/edge/gallery) 的 Video Moments Finder 中试用。\n\n[Video 4](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Copy_of_Foresight_Retrieval_Live_and_Chat_withFrame.mp4)\n\n将 EmbeddingGemma 2 用于本地文件检索，与 Gemma 4 配合进行上下文推理。可在 [Google AI Edge Foresight](https://developers.google.com/edge/foresight) 应用中试用。\n\n[Video 5](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/mediapipe-decision-api-embeddinggemma-2.mp4)\n\n通过 [MediaPipe Decision Task API](https://developers.google.com/edge/mediapipe/solutions/decision/decision_maker) 创建利用多模态上下文进行分类、路由和预测的实时决策引擎。\n\n要了解如何使用 LiteRT 构建端侧搜索和 RAG 系统，请阅读 [Google AI Edge 博客文章](http://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2)。\n\n## EmbeddingGemma 2 入门\n\n我们与以下合作伙伴密切合作，确保 EmbeddingGemma 2 可在你的开发环境中直接使用：\n\n*   **下载模型：** 在 [Hugging Face](https://huggingface.co/google/embeddinggemma-2) 和 [Kaggle](https://www.kaggle.com/models/google/embeddinggemma-2) 上获取模型权重，Gemini Enterprise Agent Platform Model Garden 即将上线。访问 [Hugging Face 上的 LiteRT 社区](https://huggingface"
+      },
+      {
+        "id": "ds_1201_009",
+        "category": "深度解读",
+        "title": "苏黎世物理AI前沿实验室：Enact Intelligence 获 3000 万美元预种子轮",
+        "tldr": "苏黎世初创公司 Enact Intelligence 获 Yann LeCun、Arthur Mensch、Thomas Wolf 等支持的 3000 万美元预种子轮，致力于赋予机器人触觉感知。文章探讨物理AI的前沿挑战与欧洲生态。",
+        "tags": [
+          "具身智能",
+          "物理AI",
+          "机器人触觉",
+          "投融资"
+        ],
+        "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 3.9,
+        "userFeedback": null,
+        "contentZh": "总部位于苏黎世的初创公司 Enact Intelligence 最近完成了 3000 万美元的 pre-seed 轮融资，投资方包括 AI 先驱 Yann LeCun、Mistral CEO Arthur Mensch 以及 Hugging Face 联合创始人 Thomas Wolf。他们押注的方向是让机器人拥有触觉。机器人可以在瞬间识别出一只玻璃杯，但知道如何稳稳握住它而不将其捏碎，才是物理 AI 的真正挑战。\n\n这正是大苏黎世地区的用武之地。\n\n许多地区都在做机器人研究，但很少能形成闭环。在大苏黎世地区，一个想法可以从大学白板走向仿真，进入精密工坊，再走向工厂或阿尔卑斯山坡，每一步都有专家在旁。\n\n![Image 2](https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png)\n这个闭环覆盖的范围远不止瑞士最大的城市。大苏黎世地区从德国边境的沙夫豪森一直延伸到阿尔卑斯山以南的提契诺，横跨十个行政分区（州）：阿尔高、格拉鲁斯、格劳宾登、沙夫豪森、施维茨、索洛图恩、提契诺、乌里、楚格和苏黎世。密度之高令人瞩目。根据 Raiffeisen Economic Research 的数据，瑞士 109 家核心机器人企业中有 68 家位于该地区，其中 57 家仅在苏黎世州。\n\n连好莱坞也会来到大苏黎世。迪士尼为其巴黎迪士尼乐园的机器人角色 Olaf 编排了与动画形象一致的行走方式，使用的是由迪士尼研究院、NVIDIA 和 Google DeepMind 共同开发的物理引擎 Newton——这三家机构都在大苏黎世地区设有研究团队。\n\n### 学习：在实验室中训练机器\n\n跟随一台机器人穿行大苏黎世地区，它的旅程始于实验室。例如，在苏黎世大学，Davide Scaramuzza 的机器人与感知团队打造了 Swift——一架击败世界冠军人类飞手的 AI 无人机。隔壁的苏黎世联邦理工学院（ETH Zurich），四足机器人 ANYmal 自学了攀登高山。再来看 ZHAW 的 HERCULES 项目（用于医疗设备清洁与消毒的人形机器人）。该项目训练人形机器人在医院消毒部门工作，来自楚格的卢塞恩应用科学与艺术大学以及提契诺的 Dalle Molle 人工智能研究所——后者是 AI 与机器学习领域数十年的先驱——将机器学习和应用 AI 加入了工作流程。\n\n这些实验室的突破正越来越多地转化为初创公司。自 2020 年以来，瑞士机器人初创公司已筹集 11 亿美元风险投资，其中 2025 年达到 4.19 亿美元的峰值。Dealroom 将苏黎世联邦理工学院列为欧洲机器人衍生企业价值第一：32 家衍生企业合计价值 29 亿美元。自 2020 年以来，ETH 校友创立了 192 家获得风投支持的 deep tech 初创公司，数量超过麻省理工学院或斯坦福大学的毕业生。这些初创公司包括 ANYbotics、后被亚马逊收购的 RIVR，以及独角兽 Gravis Robotics。总部位于苏黎世的 Flexion 由前 NVIDIA 研究人员创立，并部分获得 NVIDIA 风投部门 NVentures 的支持，已筹集 5000 万美元为人形机器人打造“AI 大脑”。\n\n### 建造：智能与精密相遇之处\n\n一旦机器人学会了一项任务，它就需要一个能安全重复执行一百万次的身体。这正是瑞士工业界的深厚积淀发挥作用的地方。\n\n以 Hexagon Robotics 的 AEON 人形机器人为例，它的设计、工程和组装都在大苏黎世地区完成。在与宝马集团和舍弗勒完成验证项目后，这家德国供应商计划到 2032 年在其全球工厂中至少部署 1000 台 AEON。AEON 所依托的精密文化，正是让施维茨的 Stäubli 成为工业机器人领域全球知名品牌、并让移动机器人进入索洛图恩 ETA 手表工厂的同一文化。\n\n“当你专门审视机器人技术与物理 AI 的这种结合时，大苏黎世地区确实是全球核心中心之一，而不仅是欧洲的，”Hexagon Robotics 总裁兼 CEO Arnaud Robert 表示。\n\n### 测试：机器与不可预测的世界相遇之处\n\n物理 AI 最严苛的测试发生在实验室之外的世界。在阿尔高，MESH 将机器人带到建筑工地，那里每天的情况都不同。ANAVIA 的无人直升机在格拉鲁斯开阔的阿尔卑斯山谷中训练。在乌里、格劳宾登和提契诺，Alpine Drone Consortium 正在创建拥有陡峭地形和快速变化天气的测试区。在沙夫豪森，Empa 的可持续机器人能力中心测试为可持续发展目标而建造的机器。能在这里应对自如的机器，几乎在任何地方都能应对。\n\n### 全球科技领袖为何在此布局\n\n许多全球最大的科技公司早已认识到该地区的潜力。Google 二十多年前就在苏黎世设立了其在美国以外最大的工程基地；迪士尼研究院、NVIDIA、Apple、Meta、Microsoft、Anthropic、OpenAI 和 MistralAI 相继跟进。较新的到来者则是冲着物理 AI 本身：中国机器人制造商埃斯顿自动化选择楚格作为其进入欧洲的门户，德国人形机器人制造商 NEURA Robotics 的创始人兼 CEO David Reger 称大苏黎世地区是“推进下一代人形系统的理想之地”。\n\n人才也与之匹配。瑞士持续位居 IMD 世界人才排名榜首，苏黎世在 AI 工程师数量上位列欧洲第三、密度第二，QS 世界大学排名将苏黎世联邦理工学院评为 2025 年欧洲最佳大学。该校自主系统实验室负责人 Roland Siegwart 估计，ETH 培养的机器人学生和博士生数量与湾区顶尖大学相当。这里每三位机器人领域领导者中就有一位来自该地区以外，但市场“仍然供不应求”，Enact Intelligence 创始人兼 CEO Manuel Galliker 表示。对于正在招聘的公司来说，窗口是敞开的。\n\n再加上政治稳定、可预测的监管和强大的知识产权保护，使该地区成为安全的建设之地，难怪瑞士在 WIPO 2026 年全球创新指数中位居榜首，大苏黎世地区也已成为长期研发投入能够获得回报的地方。\n\n美国以资本著称。中国以速度著称。大苏黎世地区如今以构建和测试物理 AI 的实验室著称。对于展望未来的公司而言，问题不仅在于建造什么，还在于在哪里建造。\n\n_对于正在权衡下一个选址的研发负责人，大苏黎世地区可提供对该地区研究伙伴、测试环境和人才的保密引荐。_ _[开始对话](https://www.greaterzuricharea.com/en/services-business-expansion-Switzerland?utm_source=mittr&utm_medium=article&utm_campaign=mit)。_\n\n_本内容由大苏黎世地区制作，并非由 MIT Technology Review 编辑团队撰写。_"
+      },
+      {
+        "id": "ds_1201_010",
+        "category": "行业动态",
+        "title": "亚马逊推出AI办公套件 Quick Docs/Sheets/Slides，挑战微软与谷歌",
+        "tldr": "AWS 发布 Quick Docs、Quick Sheets 和 Quick Slides，专为人类与AI智能体在云端协作设计。这是亚马逊进军生产力软件市场、对标 Microsoft 365 与 Google Workspace 的重要举措。",
+        "tags": [
+          "亚马逊",
+          "AI办公",
+          "生产力工具",
+          "AWS"
+        ],
+        "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+        "sourceName": "The Verge AI",
+        "score": 3.8,
+        "userFeedback": null,
+        "contentZh": "AWS 推出 Quick Docs、Quick Sheets 和 Quick Slides，直接对标 Microsoft 365 和 Google Workspace。\n\n亚马逊推出了一套全新的办公应用套件，涵盖文档、电子表格和幻灯片，这是其挑战 Microsoft 365 和 Google Workspace 的最新举措。AWS 于周一宣布的 [Quick Docs、Quick Sheets 和 Quick Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) 工具专为支持人类与 Agent 在云端协同工作而设计，与亚马逊所描述的 Microsoft Word 和 PowerPoint 等传统应用中“外挂式体验”形成鲜明对比。\n\n这些新工具被加入 [AWS Quick](https://www.theverge.com/tech/797862/google-and-amazon-web-services-announce-competing-enterprise-ai-products-on-the-same-day)——亚马逊面向企业的 AI 原生工作空间——并提供 Agent 优先架构和实时数据连接能力，使已连接的 Agent 能够持续更新项目，并在文件内留下或回复评论。Quick 拥有自己可见的光标，让用户可以追踪 Agent 正在处理的内容。这些应用将提供在线版本，并计划为惠普设备推出原生版本。\n\n亚马逊表示，Quick Docs 将于 12 月开始向客户提供预览版，Quick Sheets 和 Quick Slides 的预览版则将在 2027 年 1 月跟进。我们已向亚马逊询问这些新办公应用在结束预览、正式发布后是否会限制为仅 AWS 客户使用，如有回复将更新本文。\n\nAWS 营销主管 Julia White 告诉 [*Bloomberg*](https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps)，新的 Quick 工具是在 AI 编码 Agent 的帮助下构建的，这大幅缩短了开发时间。Agentic AI 副总裁 Swami Sivasubramanian 向 [*CNBC*](https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html) 表达了同样的看法，并表示公司在发现 Microsoft Word“根本不是合适的工具”来支持人类与 AI Agent 之间的协作操作后，才开始着手开发 Quick Docs。\n\nSivasubramanian 表示，Quick 工具的用户将能够导入 Microsoft Word、Excel 和 PowerPoint 文件，并以 Microsoft 文件格式导出，同时指出亚马逊尚未完全摆脱对 Word、Excel 和 PowerPoint 的使用。这并非亚马逊第一次推出自己的"
+      },
+      {
+        "id": "ds_1201_011",
+        "category": "前沿发布",
+        "title": "Allen AI 推出 Olmicro：开放构建的小型高效混合模型",
+        "tldr": "Allen AI 在 Hugging Face 发布 Olmicro 系列小型高效混合模型，以开放方式构建，旨在为资源受限场景提供高性能AI能力。该系列强调效率与透明度，适合边缘部署与研究用途。",
+        "tags": [
+          "Olmicro",
+          "Allen AI",
+          "高效模型",
+          "开源"
+        ],
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "sourceName": "Hugging Face Blog",
+        "score": 3.8,
+        "userFeedback": null,
+        "contentZh": "📄 技术报告 | 🤗 模型 | 💻 代码\n\n今天我们发布 **Olmicro**，一套包含五个完全开放的基础语言模型，参数规模从 2.75 亿到 27 亿不等。Olmicro 面向研究与实验而构建，为研究者和开发者提供了一种以适中算力资源研究和适配现代语言模型的方式。\n\n模型套件（即在多种规模上采用一致配方训练出的模型家族）为研究者提供了一种受控的方式来研究语言模型如何学习。2023 年发布的 Pythia 已成为同类中使用最广泛的套件之一。研究者依赖其共享的训练配方和中间检查点，来探究模型如何记忆信息以及如何发展出新能力。但自那以后，语言模型已大幅进步。Pythia 最大的模型在 MMLU 上得分接近随机水平，上下文长度仅支持 2,048 个 token。\n\n研究者曾向我们提出需求，希望获得可在适中硬件上研究的小型开放模型。通过 Olmicro，我们将 Pythia 的方法带到了更新一代的语言模型上。\n\n我们最大的模型 Olmicro 2.7B 在训练 token 数远少于大多数同类模型的情况下，性能与规模相近的强开放基础模型相当。全部五个模型均支持最长 64K token 的上下文长度，其混合架构降低了处理长输入所需的内存。我们还证明，即使是最小的 Olmicro 模型，也能以相对较少的算力进行后训练，从而大幅提升其数学推理能力。\n\n我们开放了整个训练过程，包括全部五个模型、中间检查点、训练数据与代码，以及评估结果。我们希望这些资源能让学术实验室和独立开发者更容易研究语言模型如何学习、测试新的训练技术，并在无法获得前沿规模算力的情况下为自身应用构建模型。\n\nOlmicro 是我们 **Beyond the Model** 系列四场发布中的第一场，该系列为期一周，全部为完全开放的研究发布，旨在提升 AI 的透明度与可问责性。\n\n## 五种规模，一套开放配方\n\n所有 Olmicro 模型共享一种混合架构，结合了 80% 的循环 Gated DeltaNet 层与 20% 的完全注意力层，建立在我们 **Olmo Hybrid** 架构之上。Olmicro 还去除了位置编码，我们将在下文解释这一设计选择。\n\n我们以相同的三阶段配方训练全部五种规模（2.75 亿、4.5 亿、8.1 亿、14 亿和 27 亿参数）。预训练覆盖 4,230 亿到 5.07 万亿 token，具体取决于规模。中期训练增加 1,000 亿精选 token，长上下文扩展再增加 1,000 亿，将上下文长度扩展至 64k token。\n\n预训练我们最小的模型 Olmicro 275M 在单台八 GPU NVIDIA B300 节点上约需一天。训练 Olmicro 2.7B 在 16 台此类节点上约需一周。\n\n每个 Olmicro 模型的架构。深青色代表循环 Gated DeltaNet 层，粉色代表完全注意力层。训练 token 数包括预训练、中期训练和长上下文扩展。\n\n在全部三个训练阶段和五种模型规模中，我们发布了 1,707 个中间检查点，每 1,000 个训练步保存一次（对于小于 2.7B 的模型，在长上下文扩展期间每 5,000 步保存一次）。研究者可以使用这些检查点来调查特定能力何时涌现、恢复训练运行，或从同一出发点比较不同训练方法。\n\n## Olmicro 的表现\n\n我们在 **OlmoBaseEval** 上评估了 Olmicro 以及另外 37 个开放基础模型，该基准套件随 Olmo 3 一同推出，涵盖多项选择题、阅读理解、数学和编程。\n\n尽管在许多情况下训练的 token 更少，Olmicro 仍与规模相近的模型具有竞争力。例如，Olmicro 2.7B 在 OlmoBaseEval 的五个任务簇上平均得分 56.5，与 SmolLM3 3B 的 56.7 大致相当，而使用的训练 token 不到后者的一半（5.27 万亿对 11.2 万亿）。我们还估算了有公开 token 数的非蒸馏模型的训练算力。在这一比较中，在相近算力预算下，只有 Falcon-H1 的得分高于 Olmicro。\n\n以一致配方训练全部五个模型，也让我们得以洞察性能如何随规模扩展。对四个较小 Olmicro 模型结果拟合的趋势线，对 Olmicro 2.7B 在 OlmoBaseEval 上得分的预测误差在 0.3 分以内。这种可预测性使 Olmicro 成为小规模实验的有用试验平台。\n\n实线显示对四个较小 Olmicro 模型的对数线性拟合。虚线将该拟合外推至留出的 2.7B 模型。训练预算随模型规模增加。\n\n我们还考察了不同能力开始涌现的模型规模和算力预算。我们测量的许多能力在 2.75 亿参数时已显现：我们最小的模型在多项选择题上的答题正确率远高于随机水平，并能解决数学和编程问题，而 Pythia 等较老模型在这些问题上得分处于随机水平或接近零。\n\nOlmicro 在阅读理解和问答方面尤为出色。在 OlmoBaseEval 的生成式问答簇（包括阅读理解、开放域问答以及 DROP、SQuAD 和 CoQA 等常识任务）上，Olmicro 在大多数规模上达到或超过最佳可比开放模型。Olmicro 2.7B 得分 68.6，而 SmolLM3 3B 为 67.8，Qwen2.5 3B 为 64.5。\n\n尽管 Olmicro 落后于一些更侧重数学和编程训练的基础模型，但我们在下文描述的后训练实验表明，其数学性能可以通过相对较少的额外算力得到大幅提升。\n\nOlmicro 在长上下文任务上的表现也与其他开放模型基线相当。在 32,768 token（我们比较中所有模型支持的最长上下文长度）下，Olmicro 在 HELMET（评估现实长上下文任务）和 RULER（测试从长输入中检索信息等能力）上优于大多数规模相近的基础模型。\n\n## Olmicro 的混合架构如何降低内存使用\n\nOlmicro 的目标之一是让在 GPU 内存有限的硬件上处理长文档更加实用。\n\n标准 Transformer 在每一层都使用完全注意力。为高效生成文本，它们维护一个键值（KV）缓存，存储先前 token 的表示，并随输入长度增长。对于长文档，该缓存可能消耗大量内存。\n\nOlmicro 建立在我们 Olmo Hybrid 架构之上，将循环 Gated DeltaNet 层与完全注意力层的比例从 3:1 提高到 4:1。循环层维护先前 token 的固定大小表示，与输入长度无关，而完全注意力层允许 token 直接关注先前 token。因此，只有五分之一的层需要增长的 KV 缓存。\n\nOlmicro 重复一个由四个 Gated DeltaNet 层后接一个完全注意力层组成的块。循环层维护固定大小的状态，而注意力层的 KV 缓存随上下文长度增长。\n\n在 65,536 token 时，我们估计 Olmicro 2.7B 仅需 1.55 GiB 的上下文内存，约为等效全注意力模型所需（7.50 GiB）的五分之一，并显著少于 SmolLM3 3B（4.50 GiB）或 Llama 3.2 3B（7.00 GiB）。\n\n在 32,768 token 时，Qwen3.5、Gemma 4 和 Granite 4.0 H 等较新的混合或滑动窗口模型在相近或更低的内存成本下取得了更高的长上下文综合得分。然而，Olmicro 2.7B 在长文档问答和上下文学习（衡量模型从提示中提供的示例中学习的效果）上优于 Qwen3.5 4B 和 Gemma 4 E4B。\n\n对于 Olmicro 2.7B，跟踪完整 65,536 token 上下文所需的内存小于模型权重所占用的内存。这使得在笔记本电脑和消费级 GPU 上处理长文档更加可行，同时减少了并发服务多个长上下文请求所需的内存。每个序列更低的内存占用还能为强化学习（RL）期间并行生成更多响应留出空间，这在 GPU 内存有限时训练是一大优势。\n\nOlmicro 的循环层还带来另一项架构优势。由于它们按顺序处理 token，我们可以消除显式位置编码，例如旋转位置编码（RoPE），而传统 Transformer 在扩展上下文长度时通常需要对其重新缩放。无需重新缩放位置编码，我们便可在全部三个训练阶段保持架构不变的情况下扩展 Olmicro 的上下文长度。因此，去除位置编码既简化了架构，也简化了长上下文扩展的方法。\n\n## 后训练研究的有力起点\n\n我们还希望了解小型基础模型能被多有效地适配以发展更强的推理能力。我们使用两种方法对全部五个 Olmicro 模型进行数学推理后训练实验：强化学习（RL）和有监督微调（SFT）。\n\n首先，我们实验了直接对每个基础模型应用 RL，在没有任何先期指令微调的情况下奖励正确的数学答案。仅 RL 就在短短 400 个训练步内使全部五种模型规模在 MATH-500 上的准确率至少翻倍。如下表所示，较大的 Olmicro 模型在 RL 后始终取得更高的 MATH-500 得分。Olmicro 2.7B 在 MATH-500 上从 37.4% 提升至 77.3%，其在 AIME 2026 高难度竞赛题上的 pass@1 准确率从 1.5% 升至 14.5%。\n\n对于不超过 14 亿参数的模型，这些 RL 训练运行在单台 GPU 节点上不到七小时即可完成，使 Olmicro 成为在适中算力预算下进行后训练研究的实用试验平台。\n\n深青色方块显示基础模型准确率；粉色方块显示直接从基础检查点进行 400 步 RL（无 SFT）后的准确率。对于每种模型规模，我们展示最终 MATH-500 准确率最高的运行。评估对每个提示使用四个样本，响应上限 32,768 token，温度 1.0，top-p 0.95。达到 token 上限的响应计为错误。275M 和 450M 的运行过滤了恒定奖励组，且不同规模的训练提示池不同。\n\n我们还在 **Dolci 3 Think SFT**（**Olmo 3** 有监督推理训练背后的数据集）的推理示例上微调了全部五个模型。微调后，Olmicro 2.7B 在 AIME 2026 上得分 35%，接近更大的 Qwen3.5 4B（38.9%）的表现。我们发现 SFT 性能通常随模型规模提升，尽管 810M 模型在若干数学基准上优于 1.4B 模型。\n\n这些实验共同表明，即使是我们最小的模型，也为后训练研究提供了有力的起点。研究者可以使用 Olmicro 研究不同训练技术如何影响推理能力，或开发专用模型，而无需承担使用大得多的基础模型所需的算力成本。\n\n## 探索 Olmicro\n\n小规模实验是我们在 Ai2 开发更大语言模型的重要环节。我们正将通过 Olmicro 验证的训练配方改进纳入即将进行的 Olmo 训练运行，并计划分享更多内部研究产物，包括像这样的扩展阶梯。"
+      },
+      {
+        "id": "ds_1201_012",
+        "category": "行业动态",
+        "title": "苹果与多家新闻出版商达成授权合作，提升 Siri AI 回答质量",
+        "tldr": "苹果宣布与美联社、CNN、BBC 等媒体建立商业合作，Siri AI 可引用授权新闻内容提供实时准确回答。此举使苹果加入 Meta、OpenAI 等公司的内容授权竞赛，规避版权诉讼风险。",
+        "tags": [
+          "苹果",
+          "Siri",
+          "新闻授权",
+          "内容合作"
+        ],
+        "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "sourceName": "The Verge AI",
+        "score": 3.7,
+        "userFeedback": null,
+        "contentZh": "## 更多来自[科技](https://www.theverge.com/tech)的内容\n\n![图片 1：这些游戏笔记本 Cyber Monday 促销为最新 Nvidia GPU 提供了更优惠的价格](https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[这些游戏笔记本 Cyber Monday 促销为最新 Nvidia GPU 提供了更优惠的价格](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)\n\n![图片 2：College Board 称 SAT 考生数据在 AI 协助下遭到泄露](https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400)\n\n[College Board 称 SAT 考生数据在 AI 协助下遭到泄露](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)\n\n![图片 3：通过这些 Cyber Monday 促销以更低价格入门黑胶唱片](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[通过这些 Cyber Monday 促销以更低价格入门黑胶唱片](https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026)\n\n![图片 4：OpenAI 反诉 Apple 涉嫌窃取商业机密](https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400)\n\n[OpenAI 反诉 Apple 涉嫌窃取商业机密](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)\n\n![图片 5：iFixit 对修订版 Switch 2 的拆解揭示了部分机型更换电池的便捷程度](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[iFixit 对修订版 Switch 2 的拆解揭示了部分机型更换电池的便捷程度](https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap)\n\n![图片 6：Apple Music Replay 2026 上线，可查看你的完整收听历史](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=7.7933673469388%2C0%2C84.413265306122%2C100&w=2400)\n\n[Apple Music Replay 2026 上线，可查看你的完整收听历史](https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time)\n\n![图片 7：这些游戏笔记本 Cyber Monday 促销为最新 Nvidia GPU 提供了更优惠的价格](https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400)![图片 8：这些游戏笔记本 Cyber Monday 促销为最新 Nvidia GPU 提供了更优惠的价格](https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258164_MSI_Stealth_16_AI_Plus_CES_2026_ADiBeedetto_0002.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[这些游戏笔记本 Cyber Monday 促销为最新 Nvidia GPU 提供了更优惠的价格](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)\n\nAntonio G. Di Benedetto 太平洋时间下午 12:38\n\n![图片 9：College Board 称 SAT 考生数据在 AI 协助下遭到泄露](https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=17.303921568627%2C0%2C65.392156862745%2C100&w=2400)![图片 10：College Board 称 SAT 考生数据在 AI 协助下遭到泄露](https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400)\n\n[College Board 称 SAT 考生数据在 AI 协助下遭到泄露](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach)\n\nEmma Roth 太平洋时间下午 12:32[5](https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach#comments)\n\n![图片 11：通过这些 Cyber Monday 促销以更低价格入门黑胶唱片](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&strip=all&crop=18.778385416667%2C0%2C66.666666666667%2C100&w=2400)![图片 12：通过这些 Cyber Monday 促销以更低价格入门黑胶唱片](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/audio-technica-lp120xusb-lifestyle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[通过这些 Cyber Monday 促销以更低价格入门黑胶唱片](https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026)\n\nJohn Higgins 太平洋时间下午 12:30[1](https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026#comments)\n\n![图片 13：OpenAI 反诉 Apple 涉嫌窃取商业机密](https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=17.303921568627%2C0%2C65.392156862745%2C100&w=2400)![图片 14：OpenAI 反诉 Apple 涉嫌窃取商业机密](https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS531_APPLE_V_OPEN_AI2_C.jpg?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400)\n\n[OpenAI 反诉 Apple 涉嫌窃取商业机密](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit)\n\nJess Weatherbed 太平洋时间上午 11:14[7](https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit#comments)\n\n![图片 15：iFixit 对修订版 Switch 2 的拆解揭示了部分机型更换电池的便捷程度](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400)![图片 16：iFixit 对修订版 Switch 2 的拆解揭示了部分机型更换电池的便捷程度](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ifixit_bb008f.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[iFixit 对修订版 Switch 2 的拆解揭示了部分机型更换电池的便捷程度](https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap)\n\nAndrew Liszewski 太平洋时间上午 8:42[5](https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap#comments)\n\n![图片 17：Apple Music Replay 2026 上线，可查看你的完整收听历史](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=21.862244897959%2C0%2C56.275510204082%2C100&w=2400)![图片 18：Apple Music Replay 2026 上线，可查看你的完整收听历史](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-all-time.jpg?quality=90&strip=all&crop=7.7933673469388%2C0%2C84.413265306122%2C100&w=2400)\n\n[Apple Music Replay 2026 上线，可查看你的完整收听历史](https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time)\n\nEmma Roth 太平洋时间上午 8:02[8](https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time#comments)\n\n[广告商内容来自 ![图片 19：赞助商标志](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc) 这是原生广告的标题](https://www.theverge.com/)\n\n## 头条新闻\n\n48 分钟前\n\n[Cyber Monday 结束前值得入手的最佳优惠和折扣](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)\n\n太平洋时间上午 6:36\n\n[黄仁勋明天将在国会面临质询的六个问题](https://www.theverge.com/policy/1045815/jensen-huang-trump-capitol-hill)\n\n太平洋时间上午 6:00\n\n[走进亚马逊仓库：4000 台机器人正在对你的 Eero 进行压力测试](https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi)\n\n太平洋时间上午 5:40\n\n[《GTA VI》刚刚获得包含各种修复的大型更新](https://www.theverge.com/entertainment/1046322/gta-6-update-november-30)\n\n太平洋时间上午 7:00\n\n[Grindr CEO 称异性恋约会应用做错了](https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview)\n\n*   科技\n*   AI\n*   新闻\n\n# Apple 通过与多家新闻出版商达成授权协议来改进 Siri AI 的响应\n\n新的商业合作将使 Siri AI 能够访问 AP、CNN 和 BBC 等出版商的最新新闻。\n\n新的商业合作将使 Siri AI 能够访问 AP、CNN 和 BBC 等出版商的最新新闻。\n\n作者：Andrew Liszewski\n\n2026 年 11 月 30 日，太平洋时间上午 7:15\n\n*    \n\n*    \n\n[4 条评论（全部最新）](https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc#comments)\n\n![图片 20：siri ai](https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=10.869565217391%2C0%2C78.260869565217%2C100&w=2400)\n\n![图片 21：siri ai](https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=10.869565217391%2C0%2C78.260869565217%2C100&w=2400)\n\n图片：Apple\n\n[![图片 22：Andrew Liszewski](https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/ANDREW_LISZEWSKI_BLURPLE.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96)](https://www.theverge.com/authors/andrew-liszewski)\n\nAndrew Liszewski 是一位资深记者，自 2006 年以来一直报道和评测最新的小工具和科技产品，但他从小就热爱一切电子产品。\n\n继 [Meta](https://www.theverge.com/news/838927/meta-ai-licensing-deals-cnn-fox-news-usa-today)、[Anthropic](https://www.theverge.com/ai-artificial-intelligence/1027173/anthropic-reportedly-made-a-licensing-deal-with-the-associated-press) 和 [OpenAI](https://www.theverge.com/2024/1/4/24025409/openai-training-data-lowball-nyt-ai-copyright) 等公司之后，今天 [Apple 也宣布与多家新闻出版商达成“商业合作”](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)，目标是扩展 Siri AI 以“来自网络的准确、最新信息”进行响应的能力。\n\n通过这些新协议，Siri AI 的响应可以包含来自全球新闻出版物的“过往和实时报道”授权内容，这些出版物包括美联社、BBC、澳大利亚广播公司、《大西洋月刊》、CNN、康泰纳仕、《环球邮报》、《洛杉矶时报》、《华盛顿邮报》和《每日电讯报》。这些合作还包括地方出版物，如《亚利桑那共和报》、《底特律新闻》、《印第安纳波利斯星报》和《田纳西人报》，“未来还将有更多出版商加入”。\n\n### 相关\n\n*   [Meta 与 CNN、Fox News 和 USA Today 达成 AI 授权协议](https://www.theverge.com/news/838927/meta-ai-licensing-deals-cnn-fox-news-usa-today)\n*   [Apple 开始让 Siri AI 访问第三方应用](https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps)\n\n“这些合作使 Siri AI 能够引用广泛的最新新闻来源，有助于提供更加及时和准确的响应，”[Apple 在今天公司发布的一份新闻稿中表示](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)。除了纳入和引用当前及过往报道的细节外，Siri AI 的响应还将包含用于生成其所提供答案的新闻来源链接。\n\n[4 条评论](https://www.theverge.com/tech/1046453/apple-siri-ai-as"
+      },
+      {
+        "id": "ds_1201_013",
+        "category": "前沿发布",
+        "title": "IBM 发布 Granite Docling V2：紧凑视觉语言模型实现端到端文档转换",
+        "tldr": "IBM 推出 Granite Docling V2，采用紧凑视觉语言模型实现端到端文档转换，提升文档解析与结构化效率。该模型面向企业文档处理场景，兼顾性能与部署成本。",
+        "tags": [
+          "Granite",
+          "文档转换",
+          "视觉语言模型",
+          "IBM"
+        ],
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "sourceName": "Hugging Face Blog",
+        "score": 3.7,
+        "userFeedback": null,
+        "contentZh": "IBM 的 Docling 团队今日发布 **Granite Docling V2**：两个紧凑的开源模型，可将任意页面一步转换为完整的结构化文档，每个元素各归其位。\n\nGranite Docling V2 是 SmolDocling 和 Granite Docling 258M 之后的下一代模型。它保留了前代产品的优势——用一个小模型读取整个页面——并将准确率大幅提升；新的 500M 模型也比 Granite Docling 258M 更快。\n\n**Granite Docling V2 2B**：我们最准确的模型，在十项基准测试中准确率最高，页面布局表现最佳。它能读取密集页面、小字号文本、复杂表格和公式，可处理从科学论文、财务报告到表单、报纸和幻灯片等各种文档。\n\n**Granite Docling V2 500M**：准确率紧随其后，单 GPU 上每秒处理 18.49 页。它仅对需要更仔细处理的页面（如密集页面和小字号文本）进行更细致的查看，因此在其他页面上保持高速。专为大规模文档集合转换而构建。\n\nGranite Docling V2 在十项文档转换基准测试中确立了准确率-速度前沿：2B 模型最为准确，500M 模型以更高速度提供接近的准确率。\n\n![Granite Docling V2 在十项文档转换基准测试中确立了准确率-速度前沿：2B 模型最为准确，500M 模型以更高速度提供接近的准确率。](https://cdn-uploads.huggingface.co/production/uploads/664a19d5e5b2b0e5b0e5b0e5/5b0e5b0e5b0e5b0e5b0e5b0e.png)\n\n两个模型均使用 **DocLang**——一种由 IBM、NVIDIA、Red Hat、ABBYY 和 HumanSignal 在 LF AI & Data 下成立的工作组开发的开放文档格式。每个标题、段落、表格、公式和图片都保留其类型、页面位置和阅读顺序中的位置，不会将任何内容扁平化为纯文本。通过 Docling，一次输出即可轻松转换为 Markdown、HTML 或 JSON，可直接用于搜索、RAG 和 Agent。只需要页面的一部分？只需请求表格、公式或文本即可。\n\n**需要更快的速度？** Granite Docling V2 2B Flash 和 500M Flash 在 Docling for IBM watsonx 和 Docling for IBM watsonx Software 中提供相同的准确率，但速度更快。\n\n两个模型均以 Apache 2.0 许可证开源，可通过 Hugging Face Transformers、用于快速服务的 vLLM、Apple 芯片上的 MLX-VLM 以及 Docling 运行。\n\n**快速上手：** 在 Granite Docling V2 Playground 中试用，在 Docling Benchmark Explorer 中查看对比，阅读技术报告了解构建方法。更多信息请访问 docling.ai。"
+      },
+      {
+        "id": "ds_1201_014",
+        "category": "行业动态",
+        "title": "下一代 CPU 初创公司 Nuvacore 估值达 22 亿美元",
+        "tldr": "成立仅八个月的 Nuvacore 完成 2 亿美元 A 轮融资，由 Coatue 领投，估值达 22 亿美元。该公司致力于下一代 CPU 设计，反映AI算力需求推动芯片架构创新与资本热潮。",
+        "tags": [
+          "Nuvacore",
+          "CPU",
+          "芯片融资",
+          "算力"
+        ],
+        "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+        "sourceName": "TechCrunch AI",
+        "score": 3.6,
+        "userFeedback": null,
+        "contentZh": "由前苹果工程师联合创办的芯片初创公司 [Nuvacore](https://nuvacore.ai/) 在 Coatue 领投的 A 轮融资中筹集了逾 2 亿美元，公司估值超过 22 亿美元。\n\n这家初创公司由 Gerard Williams、John Bruno 和 Ram Srinivasan 在仅仅八个月前创立，他们此前创办的 Nuvia 于 2021 年以 [14 亿美元](https://techcrunch.com/2021/01/13/two-year-old-nuvia-sells-to-qualcomm-for-1-4-billion/) 出售给了高通。\n\nNuvacore 计划打造一款高能效 CPU，目前“正处于芯片设计的极早期阶段”，联合创始人兼 CEO Gerard Williams 对 TechCrunch 表示。\n\n尽管 GPU 主导了 AI 热潮，但 AI Agent 的日益流行——它们可以执行搜索网页、运行代码等处理密集型任务——也在推动对 CPU 的需求。\n\nWilliams 表示，他相信随着越来越多的 AI 推理工作负载由通用处理器承担，对 CPU 的需求最终可能超过 GPU。“CPU 将重新回到聚光灯下，”他说。\n\nNuvacore 有一个雄心勃勃的目标：在几年内将首款芯片推向市场，并最终成为市场领导者。这意味着要与 Intel 和 Arm 等行业巨头竞争。有趣的是，后者也是 Nuvacore 的战略投资者。\n\n“我们不想做第二或第三，这意味着要与所有现有巨头对抗，”Williams 说。“业内没有多少团队能做到这一点，我相信我们这里有一个，”他补充道。\n\n这笔交易对 Coatue 来说并不寻常，该公司近年来基本避免领投早期轮次。作为对这家初创公司信心的体现，Coatue 联合创始人 Thomas Laffont 罕见地在投资组合公司中出任董事，此次加入了该初创公司的董事会。\n\nWilliams 表示，Laffont 被 Nuvacore 的技术和创始团队的过往履历所吸引，这让他对这些团队有能力承担打造新芯片这一出了名艰难的任务充满信心。“我相信你们有毅力做到这一点，”Williams 回忆起 Laffont 对他说的话。\n\nNuvacore 几个月前刚刚完成的种子轮由 Sequoia Capital 领投。\n\n这家初创公司在四个办公室拥有约 140 名员工，包括硅谷和奥斯汀的办公地点。\n\n在 AI 热潮中，芯片初创公司吸引了大量风险投资，往往在产品上市前就筹集数亿美元。但这些初创公司中的许多——包括最近估值 210 亿美元的 Etched，以及据报道正以 [50 亿美元估值](https://www.theinformation.com/newsletters/dealmaker/furiosaai-nuvacore-d-matrix-join-chip-funding-spree?rc=em6blq) 融资的 d-Matrix——都在打造专用的 AI 推理芯片，而非通用 CPU。\n\nNuvacore 及其投资者押注，AI 推理工作负载向 CPU 的转移将为打造高能效芯片的新进入者创造机会。"
+      },
+      {
+        "id": "ds_1201_015",
+        "category": "行业动态",
+        "title": "OpenAI 最新模型破解历史谜团：匿名1808年素描本作者身份",
+        "tldr": "OpenAI 最新模型通过分析匿名1808年素描本，成功识别出背后鲜为人知的法国贵族。该案例展示AI在历史文献分析中的潜力，同时也引发对AI推理能力与隐私边界的讨论。",
+        "tags": [
+          "OpenAI",
+          "历史研究",
+          "AI推理",
+          "应用案例"
+        ],
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "sourceName": "TechCrunch AI",
+        "score": 3.5,
+        "userFeedback": null,
+        "contentZh": "OpenAI 的最新模型能够在短短 20 分钟内深入挖掘历史档案，识别出一本描绘殖民时期加拿大的速写本背后不为人知的艺术家。历史学家 Mark Humphries 将这项任务交给该模型并验证了这一发现，他表示，这一发现显示了 AI 模型在那些不像数学和编程那样具有确定性的领域取得突破的潜力。\n\n“这看起来非常像 11 个月前数学所处的阶段，”Humphries 告诉 TechCrunch。“现在，这正是最让我着迷、坦白说也最让我害怕的地方。”\n\nHumphries 是加拿大滑铁卢威尔弗里德·劳里埃大学的教授，几年前开始使用 LLM，这是诸如将 1000 万页一战记录数字化等研究项目的延伸产物。LLM 读取手写文字的能力让他得以设想对如此规模的历史记录进行研究——这对一个小型学者团队来说是不可行的。\n\n凭借对 ChatGPT 6.2 Astra 的提前访问权限，Humphries 用一些关于可追溯至加拿大毛皮贸易时代的一手文献的问题对该模型进行了测试。在某些情况下，模型对作者可能是谁给出了有保留的猜测。但对于一本描绘了 1808 年一位艺术家沿大湖地区所见景象的速写本，模型仅用 20 分钟就挖到了宝藏。\n\n该模型识别出可能的艺术家是一位鲜为人知的法国贵族——沙博子爵（Vicomte de Chabot）。这个聊天机器人是如何找到 de Chabot 的？这一明显突破在于，模型找到了一篇 2014 年关于法国大革命难民博士论文中的一条脚注，该脚注引用了 de Chabot 的书面日记，这些日记曾保存在两个档案馆中，但历史学家基本不知道它们的存在。当 Humphries 查阅那些日记时，他发现了一篇日记条目，其中 de Chabot 详细描述了速写本中一幅图像的绘制过程，从而确认了这位贵族作为艺术家的身份。\n\nHumphries 说，找到这些日记并确认 de Chabot 是速写本背后的艺术家，将是一项重要的发现，尽管可能算不上历史学家职业生涯的巅峰之作。该 LLM 在庞大且并非明显相关的数据库中搜索的能力，超出了他对人类历史学家的预期。\n\n“那份文献是一位撰写关于逃离法国大革命者博士论文的法国历史学家所知道的，”他解释道。“毛皮贸易历史学家、加拿大历史学家永远不会去读那个。那不是你会偶然遇到的东西，对吧？而[那位法国历史学家]在一个特定脚注中使用它，其目的与我们正在做的任何事情都毫无关系。AI 能够做的是进行三角定位，对吧，然后找到那里的那个参考文献以及这里的这一点信息，突然间我们就意识到了它的存在。”\n\nAstra 像历史学家一样行事的能力——类似于其他前沿模型承担历史密码破译任务的能力——可能预示着模型能够承担更多人类工作的时代即将到来。然而，Humphries 并不认为它们已经准备好从事高水平的历史阐释工作，部分原因是这类工作的受众是人类。\n\n“Astra 花了 20 分钟找到这个，而我大概花了三个完整工作日才以我想要的方式把它写出来，对吧？”他说，并再次与数学领域进行了类比——在数学领域，重要的 AI 发现早在人们理解其机制之前就已通过编码工具得到验证。\n\n虽然他不确定这对他的领域未来意味着什么，但 Humphries 说他仍然认为自己五年后还会写书，因为他相信人们会想读这些书。他的研究中心雇佣的研究生数量与 AI 到来之前一样多，并且相信他们正在做的是分析一手文献的更高层次工作，而不仅仅是转录它们。\n\n“随着 AI 开始为我们做更多的历史研究，我们不会失去这样一个事实：我们想要听到人类讲述我们自身的经验，”Humphries 告诉 TechCrunch。“但话说回来，我确信一年前有很多数学家可能对数学也有同样的感受。”"
+      }
+    ]
+  },
   "2026-11-30": {
     "reportDate": "2026-11-30",
     "overview": "今日前沿动态聚焦于Google DeepMind发布Gemini 4 Argon并公开其安全开发细节，同时DeepMind在科学AI领域持续发力，利用Antigravity加速抗菌肽发现，并与新加坡政府合作推出端侧反诈骗模型。此外，Hugging Face与OpenRouter联手降低开源模型运行门槛，并展示了将180B MoE模型压缩至32GB内存运行的技术突破。",
