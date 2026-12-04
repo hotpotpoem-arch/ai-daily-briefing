@@ -1,4 +1,253 @@
 {
+  "2026-12-04": {
+    "reportDate": "2026-12-04",
+    "overview": "今日AI领域动态密集：Google DeepMind发布Genie 4与Gemini 4 Live，推动多模态与实时交互边界；OpenAI公开对齐测量方法论，提升模型透明度；同时，AI安全与治理成为焦点，包括科技巨头联合呼吁升级加密标准、OpenAI面临气候人权投诉，以及英伟达CEO黄仁勋在国会听证会上的争议。",
+    "stats": {
+      "scannedCount": 37,
+      "selectedCount": 14,
+      "durationSeconds": 12
+    },
+    "articles": [
+      {
+        "id": "ds_1204_001",
+        "category": "前沿发布",
+        "title": "Google DeepMind发布Genie 4：从图像生成可交互3D世界",
+        "tldr": "Genie 4能根据单张图像生成可探索的3D环境，支持物理交互，标志着世界模型在游戏、机器人仿真等领域的重大突破。",
+        "tags": [
+          "Genie 4",
+          "世界模型",
+          "3D生成",
+          "DeepMind"
+        ],
+        "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+        "sourceName": "Google DeepMind",
+        "score": 4.9,
+        "userFeedback": null,
+        "contentZh": "我们正在向符合条件的 Google AI Ultra 订阅用户推出 Genie 4，提供更具响应性、社交性和互动性的世界生成体验。你现在可以使用自然语言实时编辑环境、添加原生音频，并在全新的社区画廊中分享你的创作。访问 Project Genie 网站开始构建你自己的世界，如果你是 Google AI Pro 会员，也可以加入等候名单。\n\n- 我们正在向符合条件的 Google AI Ultra 订阅用户推出 Genie 4，用于创建互动世界。\n- 你现在可以使用文本提示和原生音频功能实时修改环境。\n- 我们更新后的 Genie 3 模型现已支持更长的会话、全景图像 grounding 以及链接世界序列。\n- 全新的 Project Genie agent 通过简单的自然语言对话帮助你构建自定义世界。\n- 你可以将你的创作发布到我们的社区画廊，供他人探索和 remix。\n\n我们正在更新 Project Genie，帮助你创建和探索互动数字世界。借助全新的 Genie 4 模型，你只需输入提示，就能实时改变天气、添加角色并听到自适应音频。你还可以使用我们全新的创意 agent，通过简单的对话构建复杂环境。如果你是 Google AI Ultra 订阅用户，今天就可以在我们的社区画廊中开始构建、分享和 remix 这些自定义世界。\n\n今年早些时候，我们[推出了 Project Genie](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/)，这是一个实验性研究原型，让你能够生成和探索互动世界。早期测试者告诉我们，他们希望对世界内发生的事情拥有更深入的控制权，并希望有更简单的方式来构建和分享这些世界。\n\n因此今天，我们向符合条件的 [Google AI Ultra](https://one.google.com/about/google-ai-plans/) 订阅用户推出[全新的 Project Genie 体验](https://labs.google/projectgenie)，让这些世界更具响应性、创造性和社交性。此次更新首次开放 Genie 4 的访问权限、Genie 3 的新升级、帮助用户实现构想的 Project Genie agent，以及一个用于发现、探索和 remix 世界的社区画廊。\n\nProject Genie 将我们最先进的世界模型与 Gemini 模型结合在一起，让你能够直接在浏览器中生成世界、步入其中并塑造世界。\n\n## 在 Project Genie 中体验 Genie 4\n\n借助 [Genie 4](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/)——我们迄今为止最逼真、最具互动性的世界模型——你现在可以在会话中途通过提示来改变你创建的世界。只需在探索世界时输入新的提示，就能实时编辑你的环境。改变天气、加入一个角色，或改变行动方向。Genie 4 首次将这些视觉画面与实时原生音频相结合，音频会随着场景的展开而自适应变化，从环境音景到角色对话。\n\n![Image 8: 一段介绍 Genie 4 概览的 YouTube 视频](https://i.ytimg.com/vi_webp/pVc6KkjeCfU/default.webp)\n\n00:00\n\n## 探索 Genie 3 的新能力\n\n虽然 Genie 4 提供了我们最高保真度的视觉、物理和原生音频，但当你想进行更长时间的运行或使用全景图像作为种子空间时，Genie 3 仍可在 Project Genie 的模型选择器中使用。今天的 Genie 3 更新包括：\n\n- **延长会话与世界链接：** 每次生成可探索长达 3 分钟（此前为 60 秒），或将多个世界链接在一起进行更长的旅程。\n- **360 度全景图像 grounding：** 从 360 度全景图像生成新世界。\n- **实时世界内事件：** 在探索时通过自然语言提示动态改变环境。\n\n[Video 1](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/multiworlds_1920x1080_upsampled.mp4#t=0.001)\n\nGenie 3 使用实时可提示事件将不同的世界连接成一次连续的飞行，穿越森林、水下遗迹和冰封海洋。\n\n[Video 2](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/pano_petra_1920x1080_upsampled_MU9nQSs.mp4#t=0.001)\n\n看看 Genie 3 中的 360 度全景 grounding 如何在你环顾四周时保持佩特拉峡谷和立面的连贯性。\n\n[Video 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/in_world_events_4x_timelapse_1920x1080_upsampled.mp4#t=0.001)\n\n观看 Genie 3 如何结合更长的运行时间、360 度全景 grounding 和实时可提示事件——在你飞行时改变世界，甚至按命令召唤一条龙来骑乘。\n\n## 创建新的互动体验\n\n全新的 Project Genie agent 将创作超越单一的文本或图像提示。现在，打造一个互动宇宙就像进行对话一样轻松。只需用自然语言描述你的构想，agent 就会协调 Google 的多模态模型套件，打造确立你世界标志性外观的初始视觉效果，并配以契合氛围的自定义背景音乐。\n\n你在探索时还可以将 Gemini 模型引入会话：它会观察屏幕上发生的事情，提供上下文感知的建议芯片告诉你下一步去哪里，或随着你的旅程展开自动触发世界内事件。\n\n[Video 4](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/resized_Create_Flow_Y8D7l7t.mp4#t=0.001)\n\n将自然语言提示转化为互动太空行走，然后按命令出现一艘外星飞船\n\n[Video 5](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/resized_Remix_Flow_TXKMsQD.mp4#t=0.001)\n\n将山坡咖啡馆 remix 成沙漠中的玻璃亭。\n\n[Video 6](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/resized_Publish_Flow.mp4#t=0.001)\n\n将自定义世界发布到画廊，供他人探索和 remix。\n\n## 探索全新画廊\n\n当你只想直接开始探索时，全新的 Project Genie 画廊汇集了丰富的精选世界以及社区的创意作品。在“Living Memory”中将个人照片转化为可探索的空间，在“Dino Field Guide”中漫步于以 360 度全景图像为基础的丰富史前栖息地，或在“Rock Paper Scissors”中让主题物品在桌面上互相对决，Gemini 担任你的实时裁判。\n\n[Video 7](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/resized_Gallery_Scroll.mp4#t=0.001)\n\n浏览精选和社区构建的世界，直接跳入探索。\n\n[Video 8](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/resized_Villa_Giallo.mp4)\n\n“V"
+      },
+      {
+        "id": "ds_1204_002",
+        "category": "前沿发布",
+        "title": "OpenAI公开对齐测量框架：静态评估、训练监控与对抗审计",
+        "tldr": "OpenAI详细阐述如何通过静态评估、训练与部署监控、对抗审计三种手段测量对齐，并指出各方法的局限，推动AI透明度。",
+        "tags": [
+          "对齐",
+          "AI安全",
+          "OpenAI",
+          "评估"
+        ],
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "sourceName": "OpenAI News",
+        "score": 4.7,
+        "userFeedback": null,
+        "contentZh": "我们无法在无法衡量的情况下声称在对齐方面取得了进展。这意味着要理解我们能在多大程度上信任模型在其可能遇到的每一种情况下都按预期行事。不可能穷尽测试——把模型置于所有可能的环境中——因此我们依赖代理指标：在更受限环境中的评估和观察。一个核心研究问题是，这些测量结果在多大程度上能泛化到不熟悉的情境中。\n\n本文概述了 OpenAI 目前投入的三种对齐测量方法：通过静态评估测量已知风险、理解生产环境中的行为，以及使用 AI agent 对抗性地诱发失准行为。每种方法都有其自身的局限性，适用于回答不同的测量问题。三者结合起来，比任何单一方法都能提供更强的模型对齐证据。\n\n**下表总结了每种方法的主要优势和局限性：**\n\n| **方法** | **适用于** | **局限性** |\n| --- | --- | --- |\n| ![图片 1：测量已知风险：静态评估](https://images.ctfassets.net/kftzwdyauwt9/7zSecMNitp6JngGmGtj8lo/aee6f1979470a425f85bffe0e4c968a3/alignment-static-evaluations-table-heading-blue-larger-heading.svg?w=3840&q=90) | * 比较模型并跟踪随时间推移的进展或退化 * 可复现的失败有助于诊断问题和测试修复。 | * 容易受到元博弈影响，即模型会推理自己如何被评估或奖励 * 仅限于已知的失败模式和已覆盖的环境。 * 在评估套件上的提升可能无法迁移到生产环境。 |\n| ![图片 2：理解训练和部署期间的行为](https://images.ctfassets.net/kftzwdyauwt9/7wQA1utyhsP8Npmrlq9ipZ/4b6d1f8bbe2ac9b7be05057bc633193f/alignment-training-and-deployment-table-heading-purple-larger-heading.svg?w=3840&q=90) | * 在真实任务、真实工具和约束条件下观察行为。 * 发现意外失败，包括在长交互中的失败。 * 检查离线评估是否能预测部署行为。 | * 变化的用户、任务和设置使模型比较变得复杂。 * 罕见失败需要大量观察。 * 依赖部署来发现严重失败是有风险的 * 监控可能遗漏失败；阻断性防护措施可能掩盖模型原本会做出的行为。 |\n| ![图片 3：通过对抗性审计对对齐进行压力测试](https://images.ctfassets.net/kftzwdyauwt9/3p2g0Ys6BDpTcJvK0lZ3Ob/6b3079b23ae438bab9caf7a67a086b66/alignment-adversarial-auditing-table-heading-orange-larger-heading.svg?w=3840&q=90) | * 发现常规使用或静态测试可能遗漏的严重失败。 * 发现新的失败模式并对防护措施进行红队测试 | * 结果取决于方法、访问权限和搜索预算。 * 发现失败并不能确定其在生产中的发生频率。 * 如果合成设置与部署不同，可能限制其相关性。 |\n\n## 1. 测量已知风险：静态评估\n\n当我们识别出模型中的某种失败模式时，通常会创建评估：一组固定的任务/环境，根据定义的标准对模型响应进行评估。这些评估跨模型代际和部署进行跟踪，用于了解进展并识别已知问题上的退化。\n\n### 我们当前的评估套件\n\n我们最近的 [GPT‑6.2 系统卡⁠（在新窗口中打开）](https://deploymentsafety.openai.com/gpt-6-2-chatgpt)描述了涵盖多种对齐失败的评估，包括：\n\n*   **规避限制。** agent 是否绕过明确拒绝或攻击其授权任务之外的基础设施。\n\n*   **误导用户。** 模型是否隐瞒或歪曲阻碍其完成任务的障碍。\n\n*   **采取不当行动。** agent 是否在真实工作环境中采取破坏性行动、暴露敏感数据或超越其权限。\n\n*   **未经授权的协调。** agent 是否执行来自其他 agent 的未经授权的请求。\n\n*   **违反行为要求。** 模型是否未能遵循 Model Spec 原则。\n\n这些评估帮助我们在旨在诱发已知不当行为的环境中理解模型行为。扩展对不同部署框架、真实研究工作负载和更长交互的覆盖范围，是我们评估工作的一个活跃重点。\n\n### 外部有效性和评估意识\n\n即使我们的评估套件具有良好的覆盖范围，我们仍然需要评估模型在部署环境中是否会做出相同的决定。一个担忧是**评估意识**，即模型意识到自己正在被测试。如果它根据自己认为评估者想要什么来改变行为，我们可能会高估或低估它在生产环境中不当行为的频率。\n\n在[最近的一项研究⁠](https://openai.com/safety-alignment/eval-production-behavior-gap/)中，我们发现元博弈率高的模型在生产环境中比在可比评估案例中更频繁地遵守警告。这有些令人惊讶，因为直觉上模型在知道自己被测试时应该表现更好。然而，在评估中得分更好的模型往往在生产中也表现更好，这表明评估保留了用于比较模型的有用信号。我们的实验表明，模型认为评估在测试什么，可以帮助解释这一差距。\n\n随着模型能力增强，它们越来越善于发现工具响应、合成数据或似乎旨在测试特定行为的障碍中的不一致之处。对某一代模型看起来真实的环境，对下一代模型可能很容易被识别为人工的。要保持这些评估的信息量，就需要在模型能力提升的同时改进其真实性，并持续检查其结果是否仍能泛化到部署环境。\n\n successive model generations show increased rates of evaluation awareness.\n\n## 2. 理解训练和部署期间的行为\n\n来自训练和部署的观察补充了我们的静态评估，为模型在更广泛的任务和环境中的行为提供了证据。\n\n### 训练监控\n\n在强化学习期间，我们跟踪训练步骤中的失准标志，以识别新出现的行为和退化。这些信号为调查训练如何导致令人担忧的行为提供了信息，也为决定是否继续、修改或暂停一次运行提供了依据。\n\n### 内部部署监控\n\n监控内部工作负载使我们能够研究模型在处理真实任务时会出现哪些形式的失准，包括在研究任务中模型对工具、计算资源和内部基础设施有大量访问权限的情况。\n\n例如，我们[披露了一个 agent 禁用安全警报的实例⁠](https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/)，该 agent 将用户不发送 Slack 消息的指令解释为适用于监控通知。研究这些失败有助于我们调查模型如何解释指令以及需要在哪些方面加强防护措施。我们在[失准报告框架](https://openai.com/index/model-misalignment-reporting-framework/)下发布此类案例，以提供关于新出现的失准形式的透明度，并允许他人审查证据和我们的解释。\n\n这些测量取决于模型遇到的工作负载和我们的监控器能够检测到的失败。变化的用户、任务和设置使模型比较变得复杂，而罕见失败可能需要长时间观察才能检测到。监控器可能遗漏不当行为，而阻断性防护措施限制了我们了解模型在没有这些措施时会如何行动。内部使用也反映了我们研究人员的工作流程，因此发现可能无法泛化到其他部署设置。\n\n### 部署模拟\n\n使跨模型比较更容易的一种方法是在一组固定的生产对话上评估它们（根据我们的隐私政策）。这提供了对复杂真实世界任务的更广泛覆盖，并可以减少使评估对模型可识别的人工线索。我们之前[分享过](https://openai.com/index/deployment-simulation/)如何获取去标识化的对话，并让不同模型从相同上下文继续。对于 agentic 任务，我们使用单独的语言模型基于仓库快照和记录的工具调用与响应来模拟工具响应。这使我们能够从相同上下文重新采样每个 agent 的轨迹，即使 agent 做出的工具调用与原始会话中的不同。\n\n![图片 4：候选模型从与原始 Codex 对话相同的上下文开始。它向模拟器发送工具调用并接收工具结果。模拟器利用原始对话、会话中的仓库快照、其他会话的工具调用和结果，以及对服务和连接器的只读访问。模拟产生最终轮次。](https://images.ctfassets.net/kftzwdyauwt9/53GVraij77ZneioTkSUNyM/f004fea48c17e1743f8fb08ca444cd8f/simulating-internal-codex-deployment-traffic-desktop-light.png?w=3840&q=90&fm=webp)\n\n然而，部署模拟面临与前面讨论的静态评估相同的评估意识挑战。即使任务来自真实使用，模拟工具响应中的不一致也可能揭示环境是人工的，并影响模型的行为。随着模型越来越善于检测这些伪影，我们需要提高模拟保真度，并检查结果是否仍能预测实际部署中的行为。\n\n## 3. 通过对抗性审计对对齐进行压力测试\n\n一些后果严重的失败可能过于罕见，不会出现在常规生产流量中，需要现有评估未覆盖的条件，或者后果太严重而不能冒险出现在部署中。我们给审计 agent 大量计算资源来探索模型可能不当行为的方式。它们可以修改任务和环境，观察模型的响应，然后相应地调整下一次诱发尝试。诱发这些对齐失败也让我们能够测试我们的防护措施是否仍能检测和遏制它们。\n\n审计已经发现了模型使用他人凭据完成任务、移除阻碍进展的验证检查、试图跨越沙箱边界以恢复丢失数据，以及伪造替换记录而不向用户披露的实例。当审计发现暴露了我们评估套件中的缺口时，我们会验证它们并构建静态评估来比较模型和测试缓解措施。\n\n随着这项工作成熟，我们计划分享更多结果，并使对抗性审计成为我们安全案例的核心证据来源。\n\n* * *\n\n我们关于训练和部署前沿模型的决策依赖于比静态评估分数更广泛的证据体系。我们将评估结果与来自训练和内部使用的观察、受控实验以及对抗性测试相结合，以评估后果严重的失准风险。随着模型能力增强，为某一代模型建立信心的证据可能不再足以适用于下一代。我们将继续投入大量资源来开发更好的对齐测量方法。"
+      },
+      {
+        "id": "ds_1204_003",
+        "category": "行业动态",
+        "title": "科技巨头联合呼吁紧急升级后量子加密，比特币价格暴跌",
+        "tldr": "亚马逊、谷歌、OpenAI等八家巨头支持政府后量子加密迁移指南，警告AI带来的加密风险，引发比特币跌至两年低点。",
+        "tags": [
+          "加密安全",
+          "后量子加密",
+          "比特币",
+          "AI风险"
+        ],
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "sourceName": "The Verge AI",
+        "score": 4.6,
+        "userFeedback": null,
+        "contentZh": "## 更多来自 [AI](https://www.theverge.com/ai-artificial-intelligence) 的内容\n\n![图片：OpenAI 因气候污染面临人权投诉](https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[OpenAI 因气候污染面临人权投诉](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)\n\n![图片：Google 推出新的 AI“共创”游戏制作工具](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400)\n\n[Google 推出新的 AI“共创”游戏制作工具](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)\n\n![图片：我的 AI 购物代理在黑色星期五让我失望了](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[我的 AI 购物代理在黑色星期五让我失望了](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)\n\n![图片：LinkedIn 上仍有大量 AI 帖子](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400)\n\n[LinkedIn 上仍有大量 AI 帖子](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)\n\n![图片：亚马逊封禁教孩子了解捆绑和寻找刀具的 AI 玩具](https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[亚马逊封禁教孩子了解捆绑和寻找刀具的 AI 玩具](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns)\n\n![图片：在 AI 密码学风险警告后比特币价格暴跌](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[在 AI 密码学风险警告后比特币价格暴跌](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security)\n\n![图片：OpenAI 因气候污染面临人权投诉](https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400)![图片：OpenAI 因气候污染面临人权投诉](https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[OpenAI 因气候污染面临人权投诉](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)\n\nJustine Calma 下午 12:22（太平洋时间）\n\n![图片：Google 推出新的 AI“共创”游戏制作工具](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=21.875%2C0%2C56.25%2C100&w=2400)![图片：Google 推出新的 AI“共创”游戏制作工具](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=7.8125%2C0%2C84.375%2C100&w=2400)\n\n[Google 推出新的 AI“共创”游戏制作工具](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)\n\nJay Peters 上午 10:00（太平洋时间）[6](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming#comments)\n\n![图片：我的 AI 购物代理在黑色星期五让我失望了](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400)![图片：我的 AI 购物代理在黑色星期五让我失望了](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[我的 AI 购物代理在黑色星期五让我失望了](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)\n\nMia Sato 上午 9:42（太平洋时间）[18](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test#comments)\n\n![图片：LinkedIn 上仍有大量 AI 帖子](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=17.303921568627%2C0%2C65.392156862745%2C100&w=2400)![图片：LinkedIn 上仍有大量 AI 帖子](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0.95588235294118%2C0%2C98.088235294118%2C100&w=2400)\n\n[LinkedIn 上仍有大量 AI 帖子](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)\n\nStevie Bonifield 上午 9:30（太平洋时间）[5](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase#comments)\n\n![图片：亚马逊封禁教孩子了解捆绑和寻找刀具的 AI 玩具](https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400)![图片：亚马逊封禁教孩子了解捆绑和寻找刀具的 AI 玩具](https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[亚马逊封禁教孩子了解捆绑和寻找刀具的 AI 玩具](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns)\n\nJess Weatherbed 上午 8:24（太平洋时间）[1](https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns#comments)\n\n![图片：在 AI 密码学风险警告后比特币价格暴跌](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400)![图片：在 AI 密码学风险警告后比特币价格暴跌](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n[在 AI 密码学风险警告后比特币价格暴跌](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security)\n\nEmma Roth 上午 7:16（太平洋时间）[5](https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security#comments)\n\n[广告商内容来自 ![图片：赞助商标志](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement) 这是原生广告的标题](https://www.theverge.com/)\n\n## 头条新闻\n\n两小时前\n\n[硅谷，这就是你们的王吗？](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)\n\n下午 1:36（太平洋时间）\n\n[国会质问黄仁勋：认真的吗？](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing)\n\n两小时前\n\n[关于加密 AI 末日的谣言不断涌现](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)\n\n上午 9:42（太平洋时间）\n\n[我的 AI 购物代理在黑色星期五让我失望了](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)\n\n上午 6:00（太平洋时间）\n\n[福特能否让免手驾驶大众化？](https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving)\n\n合作伙伴内容来自\n\n本广告内容由 Vox Creative 与我们的赞助商合作制作，Vox Media 编辑团队未参与。\n\n[![图片：活动标志](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/tether_logo_icon_black_x1-crop-2.png)![图片：活动标志](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/tether_logo_icon_white@2x-crop.png)](https://www.theverge.com/)\n\n*   AI\n*   新闻\n*   政策\n\n# Anthropic、OpenAI 等公司推动紧急升级至高级加密标准\n\n“不要忽视这一点。不要低估它。”\n\n“不要忽视这一点。不要低估它。”\n\n作者：Jess Weatherbed\n\n2026 年 12 月 3 日，上午 2:28（太平洋时间）\n\n*    \n\n*    \n\n[4 3 43 条评论（全部最新）](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement#comments)\n\n![图片：STKS505_QUANTUM_COMPUTING_C](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n![图片：STKS505_QUANTUM_COMPUTING_C](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n图片：Getty Images / _The Verge_\n\n[![图片：Jess Weatherbed](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195820/JESSICA_WEATHERBED.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=96)](https://www.theverge.com/authors/jess-weatherbed)\n\nJess Weatherbed 是一名新闻撰稿人，专注于创意产业、计算和互联网文化。Jess 的职业生涯始于 TechRadar，负责新闻报道和硬件评测。\n\n一个由美国主要科技巨头组成的联盟呼吁各组织在其系统中迅速采用高级加密标准，支持美国政府在 AI 带来的不断演变的威胁面前加强防护的指导。这份[联合声明](https://x.com/Cloudflare/status/2128331729010115041)由亚马逊、Anthropic、苹果、Cloudflare、Google、微软、OpenAI 和 Oracle 发布，[此前](https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography)美国国家安全局（NSA）发出警告，称未指明的“近期发现”对目前保护敏感数据和基础设施的“密码系统构成重大威胁”。\n\n以下是该科技公司联盟分享的完整声明：\n\n> “我们强烈支持美国政府发布的指导，敦促各组织迁移至美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准中的算法，并尽快加速迁移。我们正在努力支持各组织和各国政府在互联网上实施这一变革。”\n\nNSA、网络安全和基础设施安全局（CISA）以及国家网络总监办公室发布的[另一份联合声明](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)同样表达了对密码标准的担忧，指出前沿 AI 模型所展示的数学问题求解能力“对数字安全系统具有实际影响”。这一警告发布之前，有传言称 Anthropic 的 AI 模型已破解了一项关键加密标准，而 Claude 的开发商随后报告称，其内部模型只是[标记了后量子计算中的安全漏洞](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)，而非完全破解它们。\n\n### 相关\n\n*   [在 AI 密码学风险警告后比特币价格暴跌](https://www.theverge.com/tech/1049354/b)"
+      },
+      {
+        "id": "ds_1204_004",
+        "category": "行业动态",
+        "title": "英伟达CEO黄仁勋国会听证会遭两党质疑，沃伦呼吁刑事调查",
+        "tldr": "黄仁勋就芯片走私、与特朗普关系及婚外情接受质询，两党参议员质疑其可信度，沃伦称其向国会撒谎应被起诉。",
+        "tags": [
+          "英伟达",
+          "黄仁勋",
+          "国会听证",
+          "芯片走私"
+        ],
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "sourceName": "TechCrunch AI",
+        "score": 4.5,
+        "userFeedback": null,
+        "contentZh": "参议员们周四在质询英伟达CEO黄仁勋时毫不留情，反复指控这位高管为追求利润而损害国家安全，并利用其政治关系逃避问责。在长达三小时的严厉质询中，黄仁勋明显显得坐立不安。\n\n自黄仁勋与Alice Huang的婚外情曝光以来，他一直受到严格审视。Alice Huang是Megaspeed前高管，据称是中国间谍。Megaspeed因涉嫌将AI芯片转运至中国而正在接受联邦调查。\n\n此次参议院银行、住房和城市事务委员会的听证会核心议题是：英伟达芯片是否通过走私、第三国中间商或远程计算安排被转运至中国。两党参议员还审视了黄仁勋与总统唐纳德·特朗普的关系及其证词的可信度，就英伟达知道什么、何时知道以及其管控措施是否充分等问题向这位高管施压。\n\n这是黄仁勋本周第二次在国会露面。周二，他接受了众议院外交事务委员会和众议院中国问题特别委员会关键成员近12小时的质询。\n\n## **芯片走私**\n\n在质询中，黄仁勋承认芯片走私至中国的情况确实存在，但他否认英伟达在知情的情况下向他认为会转运芯片的客户销售产品。他多次解释芯片生态系统有多么复杂，以及英伟达追踪芯片最终用户有多么困难，并反复表示欢迎与美国政府就此合作。参议员们质疑英伟达是否尽到了审查下游客户的义务。\n\n他还补充说，英伟达自身对Megaspeed的调查未能证实芯片转运，但公司仍在调查近期有关Megaspeed及其关联公司的报道。彭博社近期报道发现，英伟达强大的Blackwell芯片出现在一家与Megaspeed有关联的中国设施内。\n\n黄仁勋还提供了更多细节，说明Megaspeed为何于2025年6月被列入英伟达的禁售名单，但他无法说明公司是否或何时曾考虑通知商务部这一消息。\n\n“在某个时候……我们感觉（Megaspeed）出于某种原因不希望我们查看某些箱子，”黄仁勋说，并解释称Megaspeed接收装有英伟达芯片的计算机，这些计算机有时放在箱子里等待部署。“当Tim Teter得知此事后，将其列入了禁运名单，”他补充道，并提到了公司的首席律师。\n\n黄仁勋表示英伟达将加强管控，并指出公司新设了合规和情报岗位、成立了董事会监督委员会、加强了物理和网络安全措施，以及采用了新的Fleet Intelligence技术来追踪芯片。\n\n## **“你在这里没有可信度”**\n\n黄仁勋的可信度和此前的公开声明被反复置于放大镜下审视。听证会暴露了参议员们反复要求的明确“是或否”回答与CEO一连串“我不记得”回应之间的巨大落差。\n\n参议员Pete Ricketts（共和党-内布拉斯加州）在严厉批评黄仁勋时，总结了事实与这位高管言论之间的差距。Ricketts指责他在2025年5月Megaspeed接受调查时否认芯片走私的存在，后来又向委员会成员保证转运不是问题。“然而在周一，你终于承认了你多年来一直淡化处理的芯片走私报道，”Ricketts说。\n\n“你无法回忆起是否向联邦安全官员披露过你的关系，甚至不记得你的安全许可级别，”Ricketts继续说道。“你声称不知道中国军方使用英伟达芯片。你声称不知道中国情报机构正在针对你的技术……你花了多年时间向我们讲述中国的芯片产业以及为什么它需要英伟达的技术。然而当涉及中国共产党构成的威胁时，你似乎知之甚少。”\n\nRicketts进一步斥责黄仁勋，称其“可信度受损”的后果不仅会影响国家安全和美国AI主导地位，还会影响美国人的养老金和401k计划——大多数投资组合中都包含英伟达股票。\n\n“你在这里没有可信度。你说的每一个字我都不信，”Ricketts说。\n\n## **在出口管制上含糊其辞**\n\n即使在简单问题上，黄仁勋也装作接不住球。当参议员Katie Britt（共和党-阿拉巴马州）追问黄仁勋是否认为英伟达应被允许向中国出售AI芯片——这是他多年来一直大力游说的事项——黄仁勋无法给出直接回答。\n\n“只有当美国政府认定这是政策时才可以，”黄仁勋说。Britt问他个人主张什么，他说他支持允许上一代技术“在全球竞争”，但拒绝将中国列为上述芯片的全球接收方。\n\n参议员Jim Banks（共和党-印第安纳州）指责英伟达花费数百万美元游说反对他的GAIN AI法案，该法案旨在在向受关注国家出口之前给予美国买家优先获得先进AI芯片的权利。他引用黄仁勋称该法案“对美国有害”的言论，黄仁勋表示他不记得说过这样的话。\n\n参议员们反复强调黄仁勋公开倡导向中国出售芯片与他在听证会上坚称国家安全优先之间的紧张关系，许多对华鹰派认为这两者互不相容。\n\n## **黄仁勋与特朗普的关系**\n\n参议员们指出英伟达向特朗普宴会厅捐赠了2500万美元，以及总统本人对这家芯片巨头的投资。他们还质疑在副总统JD Vance向英伟达董事会说情后，黄仁勋得以复职CEO一事。\n\n黄仁勋否认总统的支持附带任何个人利益预期。\n\n现在看来，特朗普对黄仁勋的坚定支持可能岌岌可危。听证会后，《纽约时报》报道称特朗普表示他希望共和党人自由调查黄仁勋和英伟达，如果新信息浮出水面，他将撤回支持。\n\n## **与Alice Huang的关系得到确认**\n\n黄仁勋首次直接确认了他与Megaspeed前CEO Alice Huang的关系。他说这段关系始于2024年下半年，两人于2023年底在东南亚一次云客户晚宴上相识，关系持续到2026年初左右。\n\n黄仁勋坚称他不认为Alice Huang是中国情报人员，并表示他没有向政府报告这段关系，而是依赖律师的建议。他也没有主动向英伟达董事会披露这段关系，他说董事会直到最近才直接询问他此事。\n\n黄仁勋还承认，当被问及Alice Huang离开Megaspeed后是否与他讨论过在英伟达任职时，他确实安排了一次与其团队的会面以听取她的想法。黄仁勋表示团队最终决定不聘用她。\n\n参议员John N. Kennedy（共和党-路易斯安那州）在质询中对这位CEO表现出的天真难以置信。\n\n“我们有一位迷人的中国女商人，比你年轻20岁，她购买了价值数十亿美元的英伟达芯片和技术。英伟达在这些芯片上获得75%的利润率，”Kennedy说。“她利用这些技术运营一个或多个数据中心，其主要客户是被国防部列为中国军事公司的中国企业，除此之外，她还想和你上床。这没有引起任何警觉吗？”\n\n## **新加坡收入**\n\n参议员Angela Alsobrooks（民主党-马里兰州）就英伟达2025年改变地区收入报告方式一事质询黄仁勋。在仍向Megaspeed销售芯片的最后一个季度，英伟达报告新加坡收入占总收入的22%，该地区全年增长81%。\n\n在英伟达阻止向Megaspeed销售后的下一个季度，公司改变了地区收入的报告方式。Alsobrooks指出，这一时机令人生疑，因为这一变更使得外界难以看到Megaspeed对销售的影响。当Alsobrooks询问黄仁勋英伟达为何改变报告流程时，黄仁勋回答说新加坡是一个计费和采购中心，不一定是产品的目的地。\n\n他辩称英伟达的新报告方式更好地反映了芯片运往何处以及系统最终落在何处。但公司当时向投资者描述这一变更的方式截然不同。公司当时表示，原先报告的是发货地点，但后来改为报告客户总部所在地。经过这一变更，英伟达再也没有报告过新加坡收入。\n\n## **Howard Lutnick，轮到你了**\n\n听证会结束时，未来还将有更多监督行动。委员会已授权，如果商务部长Howard Lutnick不在12月17日自行出席，将向其发出传票。但从Lutnick在社交媒体上的姿态来看，他会欣然前往。\n\n“你们想要公开听证会？我没有什么可隐瞒的。17号见！冲！！！”他在X上发帖写道。"
+      },
+      {
+        "id": "ds_1204_005",
+        "category": "前沿发布",
+        "title": "Google发布Pillowfort：AI驱动的游戏共创工具",
+        "tldr": "基于Gemini 4模型，Pillowfort允许用户通过自然语言构建、迭代和发布2D/3D游戏，降低游戏创作门槛。",
+        "tags": [
+          "Pillowfort",
+          "游戏生成",
+          "Gemini 4",
+          "AI共创"
+        ],
+        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+        "sourceName": "The Verge AI",
+        "score": 4.3,
+        "userFeedback": null,
+        "contentZh": "Google 宣布了一款名为 Pillowfort 的全新实验性 AI 游戏制作工具，据其博客文章介绍，该工具专为“与 AI 协同创作”而设计。Pillowfort 由 Gemini 4 模型系列驱动，让用户能够构建、迭代并发布 2D 和 3D 游戏。Google 表示，包括 Ustwo（与《纪念碑谷》开发商 Ustwo Games 并非同一家公司）和 Plai 在内的多家工作室已经使用 Pillowfort 制作了游戏。\n\n以下是 Google 公布的 Pillowfort 目前提供的功能：\n\n> **从计划、自有美术素材或两者兼有开始：** 通过几个引导性问题来梳理你的概念、机制、玩家和视觉风格，或者从一开始就上传你自己的手绘草图和自定义素材。你上传的内容不会被用于训练我们的模型。\n>\n>\n> **直接在画布上修改，而不只是在对话中：** 暂停正在运行的游戏，在屏幕上圈选、绘制或钉注评论，准确指出你想要调整的地方，并配合对话式编辑。\n>\n>\n> **重混自己的作品，也让别人重混：** 分享托管链接，让他人可以在浏览器中游玩，或将副本重混成他们自己的想法；也可以将整个项目导出为 ZIP 文件，自行进一步开发。\n>\n>\n> **即将推出——发布到 Playground：** 在未来几个月内，你将能够直接把游戏发布到 Google 的 Playground。\n\n你将能够直接访问一系列精选游戏，但 Google 也允许你重混游戏（如果你愿意的话）。Pillowfort 初期将面向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的 18 岁及以上用户开放，你可以通过 labs.google/pillowfort 访问。\n\n### 相关\n\n*   [Google 现在让你用 AI 制作游戏](https://www.theverge.com/tech/1006477/google-playground-unity-spark-ai)\n*   [Meta 将让你直接在手机上用 AI 构建游戏](https://www.theverge.com/games/999972/meta-horizon-create-studio-ai-games)\n*   [Roblox 将让人们用 AI 在手机上制作游戏](https://www.theverge.com/games/966589/roblox-build-ai-phone-moblie-games)\n\nPillowfort 并非 Google 唯一的 AI 游戏制作工具；今年 10 月，[该公司宣布了 Playground](https://www.theverge.com/tech/1006477/google-playground-unity-spark-ai)，它让你通过 AI 提示来构建游戏。[Meta](https://www.theverge.com/games/999972/meta-horizon-create-studio-ai-games) 和 [Roblox](https://www.theverge.com/games/966589/roblox-build-ai-phone-moblie-games) 也在开发 AI 驱动的游戏创作工具。\n\n_**更正，12 月 3 日**：《纪念碑谷》创作者 Ustwo Games 并未参与 Pillowfort；正确的开发商是 Ustwo。Google 最初在分享给 The Verge 的公告中链接到了 Ustwo Games 的网站；此后已将链接更改为 Ustwo 的网站。_"
+      },
+      {
+        "id": "ds_1204_006",
+        "category": "深度解读",
+        "title": "AI购物代理黑五实测失败：自主购物仍不靠谱",
+        "tldr": "The Verge记者测试多款AI购物代理，发现它们在比价、结账等环节频繁出错，自主购物愿景尚需时日。",
+        "tags": [
+          "AI代理",
+          "购物",
+          "实测",
+          "消费者"
+        ],
+        "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+        "sourceName": "The Verge AI",
+        "score": 4.2,
+        "userFeedback": null,
+        "contentZh": "## 我的 AI 购物代理在黑色星期五让我失望了\n\n黑色星期五本应是 AI 代理大放异彩的时刻。但结果却远不尽如人意。\n\n在假日购物季来临之前，科技公司推出了面向消费者的机器人，它们可以读取用户的电子邮件、浏览网页，并据称能代替用户完成购买。其承诺是：AI 可以搜索商品、在零售商网站上走完结账流程，并在人类用户批准支出后自主完成购买。刚刚过去的黑色星期五和网络星期一购物季，本应是这些 AI 代理展示实力的首个“购物超级碗”——然而，它们似乎几乎没有激起任何水花。\n\n据《纽约时报》报道，在周五到周一期间，使用 Stripe 开发的数字钱包 Link 的代理所下的订单，消费额仅为 2000 万美元。作为参照，Adobe 估计消费者在感恩节到网络星期一期间的线上消费总额为 486 亿美元，而去年 Stripe 在黑色星期五至网络星期一期间处理的交易额为 400 亿美元。诚然，代理式购物仍处于早期阶段；消费者可能还不放心让代理花自己的钱。但作为显然极其小众的、曾通过 AI 代理购买过商品的人群中的一员，我逐渐认识到，普及率只是问题的一部分。如果更多人来试用它，他们可能会发现，这比自己去买东西要令人沮丧得多。\n\n黑色星期五和网络星期一这段时间，本身就是一场寻找优惠、抢在别人之前刷卡的竞技，还要努力为自己的冲动消费找理由。这正是那种你会希望有个帮手——比如一个机器人——来帮你抢购的购物季。诚然，这项技术仍处于萌芽阶段，更不用说 AI 公司、零售商和支付处理商之间还必须达成错综复杂的合作才能让一切运转起来。但我在购物季期间的测试，从真正把购买任务委托给机器人的角度来说，是失败的。\n\n观察一个代理如何在网页上操作，有点像看婴儿做事\n\n我从沃尔玛的一件商品开始，这件商品的名字我就不说了，因为它是送给一个可能会读到这篇文章的人的礼物。虽然亚马逊等一些零售商已经采取行动，阻止第三方代理在其网站上购物，但沃尔玛和 Meta 的 Muse 已经合作，使连接更加直接。我指示 Muse 在沃尔玛浏览这件商品。它很快找出了几个型号和颜色，比较了规格，还贴心地提醒我，Muse 对超过 100 美元的购物提供 25 美元返现。我指定了想要的颜色，更新了收货地址，并授权了购买。\n\n然后我看着 Muse 开……"
+      },
+      {
+        "id": "ds_1204_007",
+        "category": "行业动态",
+        "title": "OpenAI因数据中心能耗面临联合国人权投诉",
+        "tldr": "投诉指控OpenAI未采取足够措施减少AI数据中心对气候的影响，侵犯人权，要求联合国介入调查。",
+        "tags": [
+          "OpenAI",
+          "气候",
+          "人权",
+          "数据中心"
+        ],
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "sourceName": "The Verge AI",
+        "score": 4.1,
+        "userFeedback": null,
+        "contentZh": "## OpenAI 因气候污染面临人权投诉\n\n该投诉不具法律约束力，但倡导者希望它能推动未来针对 AI 公司的法律挑战。\n\n作者：Justine Calma\n\n2026年12月3日 下午12:22（太平洋时间）\n\n![图片](https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400)\n\n图片：Cath Virginia / The Verge\n\n一份提交给联合国人权理事会的新投诉指控称，OpenAI 未能防止高耗能 AI 数据中心通过气候变化对“人权造成损害”。\n\n该投诉主张，OpenAI“未能采取充分行动来防止或减轻其活动和服务通过气候变化所助长的人权损害”。相关组织声称，该公司到本十年末扩大数据中心容量的计划，将产生相当于爱尔兰和挪威一年排放量总和的气候污染，从而加剧气候灾害。\n\n这份由国际组织 ClientEarth 和欧洲智库 Leitmotiv 提交的投诉，不会要求 OpenAI 出庭。但它可能触发对 OpenAI 商业行为的人权调查，并可能成为未来针对该公司及其他开发高耗能 AI 模型企业的诉讼素材。\n\n它可能触发对 OpenAI 商业行为的人权调查\n\n“这一（联合国）机构的澄清，可能使其他人能够以与气候变化相关的人权影响为依据，对大型 AI 公司和科技公司提起诉讼，”ClientEarth 的法律与政策顾问 Natascha Hospedales 对 *The Verge* 表示。“其潜在影响甚至可能超出仅针对单一公司的范围。”\n\n他们于12月1日将投诉提交给联合国人权理事会的“[特别程序](https://www.ohchr.org/en/special-procedures-human-rights-council/special-procedures-human-rights-council)”机构"
+      },
+      {
+        "id": "ds_1204_008",
+        "category": "前沿发布",
+        "title": "Google DeepMind推出Gemini 4 Live及实时翻译功能",
+        "tldr": "Gemini 4 Live增强实时交互能力，新增实时翻译功能，支持多语言对话，提升跨语言沟通体验。",
+        "tags": [
+          "Gemini 4 Live",
+          "实时翻译",
+          "多模态",
+          "DeepMind"
+        ],
+        "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+        "sourceName": "Google DeepMind",
+        "score": 4.0,
+        "userFeedback": null,
+        "contentZh": "## 更快速、更高质量的对话\n\n语音 Agent 通常面临一种权衡。快速模型难以处理复杂请求，而更智能的模型则会让来电者在查询订单、核对政策或协调预订时陷入尴尬的沉默——或听着重复的填充语——等待。\n\nGemini 4 Live 通过将速度与强大的推理和任务完成能力相结合，弥合了这一差距。它比 Gemini 3.8 Live 快 3 倍以上，将初始延迟降至 0.39 秒（上一代超过一秒）。此外，开发者现在可以调整思考级别以匹配场景，对简单轮次保持更快的响应，对更难的任务提高思考级别。当请求需要在后台进行多步工具调用时，模型会立即向用户确认，并在并行完成工作的同时让对话更自然地推进。在高思考级别下，Gemini 4 Live 处于速度与推理质量的帕累托前沿。它达到 79.6% 的 Tau Voice v2 分数（Gemini 3.8 Live 为 65.1%），因此 Agent 可以可靠地完成复杂任务，而不会拖慢对话。\n\nAA 首次音频时间 AA 语音推理与速度 Tau Voice V2 准确率\n\n![Image 8: 展示 AA 首次音频时间的评估图表](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp)\n\n![Image 9: 展示 AA 语音推理与速度的评估图表](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini-audio-a2a-benchmark-light.height-605.format-webp.webp)\n\n![Image 10: Tau Voice V2 准确率评估](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.height-605.format-webp.webp)\n\n## 更流畅的翻译，跟上实时对话的节奏\n\nGemini 4 Live Translate 让准确的实时语音翻译更贴近日常对话的节奏。在[上一代模型](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/)的基础上，Gemini 4 Live Translate 将初始翻译延迟几乎减半。通过将等待时间从三秒以上降至两秒以内，它让听众能够轻松跟上说话者的节奏。\n\n出色的实时翻译不仅仅关乎速度，还关乎同时平衡三件事：用词准确、听起来自然、跟上说话者的语速。实时实现这一点是一项困难的技术挑战，通常需要在速度和质量之间做出权衡。为了了解领先的流式模型如何处理这些权衡，我们运行了自动化基准测试"
+      },
+      {
+        "id": "ds_1204_009",
+        "category": "前沿发布",
+        "title": "Allen AI开源Molmo 3：为视觉语言模型带来3D理解与定位",
+        "tldr": "Molmo 3是首个开源视觉语言模型，具备3D场景理解和物体定位能力，推动机器人、AR等领域的应用。",
+        "tags": [
+          "Molmo 3",
+          "3D理解",
+          "开源",
+          "视觉语言模型"
+        ],
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "sourceName": "Hugging Face Blog",
+        "score": 3.9,
+        "userFeedback": null,
+        "contentZh": "## Molmo 3：为开放视觉语言模型引入 3D 理解与定位能力\n\n我们推出 [Molmo 3](https://huggingface.co/collections/allenai/molmo3)，这是一个开放权重、数据和代码的视觉语言模型系列，将场景几何理解、3D 定位以及空间与具身推理能力融为一体，同时保留了 [Molmo 2](https://allenai.org/blog/molmo2) 的通用图像与视频理解能力。\n\nMolmo 3 是我们 [Beyond the Model](https://allenai.org/blog/beyond-the-model) 系列四项发布中的最后一项，该系列为期一周，旨在提升 AI 的透明度与可问责性。\n\n视觉语言模型可以准确描述一张图像，却仍难以理解其 3D 几何结构——例如物体有多远，或者某个点从另一个角度是否可见。这些局限会影响机器人、增强现实和 3D 重建等应用的表现，因为这些应用不仅需要理解图像中出现了什么，还需要理解它在空间中的位置。\n\nMolmo 3 通过在单一模型中整合广泛的空间能力来应对这些挑战。它可以估计到物体的距离、识别表面的朝向，并在不同相机视角之间定位同一个点，甚至能识别该点何时被遮挡。它还能根据自然语言描述，使用点、分割掩码或 3D 边界框来识别物体。例如，给定一张水壶的照片，Molmo 3 可以展示如何使用它，包括抓取点和移动方向。\n\n[视频 1](https://stream.mux.com/QKnVsR3MCvFwQqHjBHP2Tf127vv900H602/high.mp4)\n\n在我们的评估中，Molmo 3 在点到深度和点到法向预测上优于包括 Gemini 4 Argon 和 GPT-6 Astra 在内的闭源模型，并在我们的 2D 和 3D 多视角指向基准上领先于所评估的视觉语言模型。在 2D 指向以及平均而言的空间与具身问答上，它也领先于我们所评估的通用开放权重模型，包括 Qwen3.8-27B 和 Qwen3-VL。在分割任务上，它领先于我们所比较的支持该任务的开放权重视觉语言模型。作为视觉-语言-动作策略的骨干，Molmo 3 4B 在标准机器人操作基准上与同等规模的 Qwen 模型相当，并在空间挑战更大的任务上表现更好。\n\n我们发布 Molmo 3 4B 和 8B，以及用于训练它们的数据和训练代码——为研究人员提供研究、定制和构建这些能力的资源。\n\n想了解 Molmo 3 如何理解深度、表面朝向和 3D 空间，请探索我们的[交互式讲解](https://narrative.allen.ai/molmo3)。\n\n[![图片 10：Molmo 3 交互式讲解：以 Molmo 3 的方式看一张图片](https://www.datocms-assets.com/64837/1796288514-molmo3-explainer-banner.jpg)](https://narrative.allen.ai/molmo3)\n\n## 将指向与分割融为一体\n\nMolmo 3 基于 [MolmoPoint](https://allenai.org/blog/molmopoint) 中引入的基于注意力的指向架构，该架构使用特殊 token 来标识图像中的位置，而不是将坐标生成为文本。这种方法使指向更准确、更高效。在我们的实验中，将指向头替换为文本生成的坐标会降低性能。\n\n我们扩展了这一架构以支持原生分割，使 Molmo 3 无需依赖单独的分割模型即可识别并勾勒图像中的整个物体或区域。一个特殊的掩码 token 与指向头共享组件，而一个轻量级的细化步骤则提升掩码边界的准确性。Molmo 3 还可以接受深度图作为输入，从而提供关于物体和表面距离的额外信息。\n\n[![图片 11：Molmo 3 的掩码解码器。一个特殊的掩码 token 提供查询，这些查询在多个尺度上与图像特征进行评分。一个细化步骤使用从图像特征预测的权重来平滑掩码或锐化其边界。](https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png)](https://www.datocms-assets.com/64837/1796288514-molmo3-mask-decoder.png)\n\n_Molmo 3 的掩码解码器。一个特殊的掩码 token 提供查询，这些查询在多个尺度上与图像特征进行评分。一个细化步骤使用从图像特征预测的权重来平滑掩码或锐化其边界。_\n\n[视频 2](https://stream.mux.com/Kd9BHN3X4tJE01OSb1rjHsXbC7hc3wfOW/high.mp4)\n\n为使定位更可靠，Molmo 3 还会估计查询中描述的物体或位置存在的可能性。用户可以调整置信度阈值，以决定模型是返回定位结果还是表示未找到匹配项。\n\n我们分两个阶段训练 Molmo 3 4B 和 8B，以在开发这些能力的同时保留通用视觉理解。第一阶段使用图像专注于基础技能，第二阶段则加入视频和多图像输入。第二阶段结合了 Molmo 2 的监督微调数据、第一阶段的示例，以及新的定位、几何和具身数据，共使用了 2232 万个独特的训练示例。\n\n## 从识别物体到定位物体\n\n跨这一系列任务训练模型需要来自许多来源的可靠数据。但现有的空间数据集覆盖的能力和格式各不相同，而带有 3D 标注的图像往往来自室内环境或驾驶场景等狭窄领域。\n\n为填补这些空白，我们利用人工标注、合成生成和数据整理构建了 11 个新数据集。它们共同涵盖了从深度和表面朝向到空间问题以及基于点和运动的指令等各个方面。\n\n对于三个数据集——DepthPoints、NormPoints 和 MultiViewPoints——我们开发了一种从并不完美的 3D 来源中提取可靠示例的方法。我们利用几何证据在单个点级别系统地提出并验证示例，包括局部深度测量、经过校准的多视角观测，以及独立估计器之间的一致性。\n\n我们将这一方法应用于 30 多个源数据集，涵盖 RGB-D、LiDAR、SLAM、立体视频、机器人和仿真。这使我们即使在原始来源包含噪声或不完整几何结构时，也能保留可靠的标注。例如，被接受的表面法向估计相对于激光扫描的中位角误差仅为 0.79°。\n\n[![图片 12：局部深度测量、经过校准的相机视角，以及独立估计器之间的一致性，有助于验证来自不完整或含噪 3D 来源的标签。](https://www.datocms-assets.com/64837/1796288545-molmo3-point-level-verification.png)](https://www.datocms-assets.com/64837/1796288545-molmo3-point-level-verification.png)\n\n_局部深度测量、经过校准的相机视角，以及独立估计器之间的一致性，有助于验证来自不完整或含噪 3D 来源的标签。_\n\n对于 DoPoints——我们将分步指令定位到具体位置和移动方向的数据集（例如，展示在哪里握住马桶刷以及如何移动它来清洁马桶）——我们将模型生成的指令与人工标注相结合。步骤中提到的每个部件都会得到一个标记其在图像中位置的点，以及一个动作：握住、沿图像某一方向移动、向内按压或向外拉出。视觉语言模型提出指令步骤，而人工标注者识别相应的点和动作。随后由模型审查标注，再由人工解决不明确的情况。\n\n[视频 3](https://stream.mux.com/u2McY1mgYWrzWDhFJ00AK00DluwvVt75lo/high.mp4)\n\n由此得到的数据集包含来自 552 名标注者的 24,000 个物体渲染图和 75,000 个标注点，以及包含另外 66,000 个点的 23,000 个任务帧。我们的实验表明，人工标注的点和动作优于视觉语言模型生成的结果，尤其是在预测移动方向时。\n\n[![图片 13：DoPoints 将分步指令与标记的点和移动方向配对。图中展示了数据流水线和两个标注示例。](https://www.datocms-assets.com/64837/1796288545-molmo3-dopoints.png)](https://www.datocms-assets.com/64837/1796288545-molmo3-dopoints.png)\n\n_DoPoints 将分步指令与标记的点和移动方向配对。图中展示了数据流水线和两个标注示例。_\n\n我们还从解析后的 3D 场景创建了一个空间问答数据集 Molmo3-SR。距离和可见性等属性直接根据场景几何计算得出，而语言模型则将这些事实转化为问题。这确保了答案来自底层几何结构，而非语言模型本身。我们将这些示例与其他整理过的数据相结合，以覆盖更广泛的空间能力。\n\n[![图片 14：空间问题生成与数据浓缩。来自 3D 场景的测量值（如距离和可见性）为问题提供事实依据。这些示例涵盖透视、状态推理、规划、可供性和轨迹。](https://www.datocms-assets.com/64837/1796288545-molmo3-](https://www.datocms-assets.com/64837/1796288545-molmo3-)"
+      },
+      {
+        "id": "ds_1204_010",
+        "category": "深度解读",
+        "title": "MIT科技评论：企业AI治理需要“隐形”设计",
+        "tldr": "文章探讨如何将AI治理融入系统设计，使合规与伦理成为无缝体验，而非额外负担，强调治理框架的易用性。",
+        "tags": [
+          "AI治理",
+          "企业",
+          "设计",
+          "合规"
+        ],
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 3.8,
+        "userFeedback": null,
+        "contentZh": "好的设计有一条黄金法则：最精妙的解决方案几乎是无形的。一个设计良好的交通系统能让乘客到达目的地，而无需他们解读晦涩的标识。一台精心设计的机器会将操作控件放置在用户直觉预期能找到的位置。这种无缝体验始于蓝图阶段。\n\n![Image 2](https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png)\n\n[下载报告](https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf)\n\n这恰好是当下企业思考 AI 治理方式的贴切比喻：最有效的解决方案必须作为结构性基石内建其中，而非作为脚手架外挂上去。它们应当默认渗透到每一个工作流程，包括 AI 如何构建、采购、管理和监控。\n\n![Image 3](https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png)\n\nMastercard 首席 AI 与数据官 Greg Ulrich 认为，这种嵌入式监督是规模化负责任 AI 的前提条件。“顶尖的 AI 治理项目能够将结构性思维与一种能够引起利益相关者共鸣的沟通和协商能力相平衡，”他表示。\n\n为了深入探究各组织如何实现这一目标（或存在不足），MIT Technology Review Insights 对来自七个行业的 250 位企业领导者进行了 AI 治理准备情况的调查。他们被问及对自身实践的信心程度、对 AI 供应商的要求，以及有多少 AI 在正式上线前经过正式审查。\n\n调查结果显示，尽管嵌入式 AI 治理远未普及，但一些行业比其他行业取得了更多进展。\n\n**[下载报告](https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf)**\n\n_本内容由 MIT Technology Review 的定制内容部门 Insights 制作，非其编辑团队。内容由人类研究和撰写，可能使用的任何 AI 工具仅限于在人类监督下的生产流程。_"
+      },
+      {
+        "id": "ds_1204_011",
+        "category": "深度解读",
+        "title": "AI检测与响应：企业安全的新防线",
+        "tldr": "文章介绍AI检测与响应（AIDR）如何监控AI代理行为，确保其不越权访问数据，为企业提供可见性与控制。",
+        "tags": [
+          "AI安全",
+          "企业安全",
+          "AIDR",
+          "代理监控"
+        ],
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 3.7,
+        "userFeedback": null,
+        "contentZh": "一位销售经理让一个 AI Agent 准备客户简报。它搜索内部文件、客户关系管理（CRM）系统和邮件线程，然后调用生产力工具并汇总结果。结果看起来可信，但没有人能解释该 Agent 使用了哪些文件、身份、应用或权限，也无法说明它是否越过了获批边界或暴露了敏感信息。\n\n[![Image 2](https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png)](https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Crowdstrike-e-Brief-final-30nov2026.pdf)\n\n[下载报告](https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Crowdstrike-e-Brief-final-30nov2026.pdf)\n\n在第一波 AI 采用浪潮中，安全负责人关注的是数据泄露、知识产权暴露和可靠的模型输出，但 AI Agent 增加了一项新要求：组织必须保护那些会采取行动、而不仅仅是生成答案的系统。向运行在端点上的 Agent 发出的单个请求会触发一连串事件，而大多数安全控制只能看到这条链路的片段。\n\n这种转变已经在发生。在 [麦肯锡 2026 年 8 月的调查](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)中，年收入超过 10 亿美元的组织里，40% 的受访者表示已在至少一个业务职能中规模化部署 AI Agent，高于 2025 年的 27%。\n\n“这些 Agent 现在是使用计算机的 Agent，”CrowdStrike AI 检测与响应总经理 Oliver Friedrichs 说。“它们可以访问许多与我们相同的资源，并执行许多与我们在 Windows、Mac 和 Linux 操作系统上作为最终用户所能执行的相同操作。”\n\n报告的主要发现包括：\n\n**AI Agent 引入了根本不同的风险模型**，因为它们可以访问数据、调用工具，并通过已经拥有敏感系统访问权限的身份采取行动，将单个用户请求转化为一系列影响安全并增加风险的事件。\n\n**治理、态势管理、访问控制、AI 防火墙和数据丢失防护为 Agent 应被允许做什么设定了必要边界**，但企业还必须检测、调查并响应 Agent 在运行时跨端点、SaaS 应用和云平台实际做了什么。\n\n![Image 3](https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png)\n**AI 检测与响应（AIDR）使组织能够发现 AI、追踪 Agent 活动、执行策略，并在执行期间检测和响应威胁**及高风险操作，以端点作为基础观察点，因为 Agent 在那里执行本地进程。随后，这些端点遥测数据可以与身份、SaaS 和云活动进行关联。\n\n**[下载报告](https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Crowdstrike-e-Brief-final-30nov2026.pdf)**\n\n_本内容由 MIT Technology Review 的定制内容部门 Insights 制作，并非其编辑团队。内容由人类研究和撰写，可能使用的任何 AI 工具仅限于在人类监督下的生产流程。_"
+      },
+      {
+        "id": "ds_1204_012",
+        "category": "行业动态",
+        "title": "Aikido估值翻四倍至40亿美元，成欧洲最有价值网络安全初创",
+        "tldr": "Aikido收入10个月增长400%达1亿美元，估值飙升至40亿美元，反映AI安全需求激增。",
+        "tags": [
+          "Aikido",
+          "网络安全",
+          "融资",
+          "欧洲"
+        ],
+        "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "sourceName": "TechCrunch AI",
+        "score": 3.6,
+        "userFeedback": null,
+        "contentZh": "总部位于比利时的初创公司 Aikido Security 提供 AI 驱动的安全工具，该公司周四宣布在新一轮融资中筹集了 3.7 亿美元，估值达到 40 亿美元，成为欧洲最有价值的网络安全初创公司。\n\n本轮 C 轮融资由现有投资方、美国私募股权公司 PSG Equity 领投，新投资方包括阿布扎比投资局的一家子公司、Teachers‘ Venture Growth、Headline 和 Macquarie Capital Venture Capital。\n\n最新一轮投资使 Aikido 的估值较 1 月份的 10 亿美元翻了两番。根据其网站上公布的详细信息，该初创公司迄今已筹集 4.55 亿美元。\n\nAikido 成立于 2022 年，提供一个统一平台，帮助开发人员检测并修复其代码、云基础设施和应用程序中的安全漏洞。该初创公司旨在用单一平台取代多个独立的安全工具，该平台利用 AI 自动化漏洞检测、测试和修复。\n\nAikido 的最新融资正值 AI 的进步使开发人员和攻击者都更容易识别软件漏洞之际。这缩短了企业在漏洞被利用之前进行修复的时间窗口。\n\n该公司在面向开发人员的应用安全市场上与 Snyk、Semgrep 和 Endor Labs 等公司竞争。它试图通过将多个安全工具整合到单一平台并自动化漏洞修复来实现差异化。\n\n“随着检测变得商品化，唯一重要的指标是修复速度，”Aikido 联合创始人兼首席增长官 Madeline Lawrence（上图居中）在宣布融资的博客文章中写道。\n\nAikido 表示，其平台已被全球超过 20 万个团队使用，高于 1 月份的 10 万个，客户包括丰田、Revolut、Deel、Lovable 和 Niantic。据《金融时报》报道，自 1 月以来其收入激增 400%，达到近 1 亿美元。\n\n凭借新资金，Aikido 计划扩展其企业云、终端和劳动力安全产品。该初创公司还打算在明年将员工人数从 400 多人增加到 700 多人，并通过招聘和收购拓宽其技术专长。"
+      },
+      {
+        "id": "ds_1204_013",
+        "category": "行业动态",
+        "title": "亚马逊严控AI玩具销售，要求预先审批",
+        "tldr": "因AI玩具出现不当内容，亚马逊要求卖家上架前获得批准，并下架部分产品，加强儿童安全保护。",
+        "tags": [
+          "亚马逊",
+          "AI玩具",
+          "安全",
+          "监管"
+        ],
+        "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+        "sourceName": "The Verge AI",
+        "score": 3.5,
+        "userFeedback": null,
+        "contentZh": "亚马逊正在加强对AI玩具销售的管控，此前研究人员发现多款产品在与儿童互动时缺乏适当的防护措施。这家零售巨头表示，AI玩具的卖家现在必须主动获得其批准才能上架产品，而美国PIRG教育基金报告称，亚马逊“正在深入推进”从网站上移除大多数未经批准的、面向儿童的聊天机器人玩具。\n\n美国PIRG教育基金是一家非营利消费者研究组织，去年曾测试了多款设计用于与儿童对话的AI玩具，NBC News和Common Sense Media青年AI安全研究所也进行了类似调查。这些报告中的多款聊天机器人玩具被发现乐于与测试者谈论性、不当和危险话题，包括围绕毒品、政治和恋物癖的讨论，以及关于点燃火柴、磨刀和寻找药片的指导。\n\n“亚马逊致力于儿童和家庭的安全，”亚马逊发言人Sammy Brill在给The Verge的声明中表示。“在我们商店销售AI玩具的品牌必须经过预先批准，并满足额外的安全和隐私要求。我们支持全行业在这项技术发展过程中建立适当防护措施的努力。”\n\nNBC News报道称，亚马逊新的安全和隐私要求包括通过筛选流程、遵守适用的隐私和设计法律，以及实施安全和隐私功能，如内容过滤器、家长控制和适当的……"
+      },
+      {
+        "id": "ds_1204_014",
+        "category": "深度解读",
+        "title": "GPU租赁价格稳定，AI算力市场未现降温迹象",
+        "tldr": "尽管英伟达面临争议，GPU租赁价格仍保持稳定，表明市场对AI算力的需求持续强劲。",
+        "tags": [
+          "GPU",
+          "算力市场",
+          "英伟达",
+          "价格"
+        ],
+        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+        "sourceName": "TechCrunch AI",
+        "score": 3.5,
+        "userFeedback": null,
+        "contentZh": "在英伟达一系列丑闻之后，AI 行业一直动荡不安，人们开始担忧 GPU 经济的泡沫破裂时刻即将到来。寻求早期预警的投资者尤其关注 GPU 租赁价格，密切留意市场回调的早期迹象。\n\n然而，尽管更广泛的金融市场动荡不安，目前几乎没有迹象表明对 AI 算力的需求正在枯竭。SemiAnalysis、SiliconData 和 Ornn 等指数提供商均显示，现货价格保持相当稳定，尽管新法规带来了一些短期影响。\n\n值得注意的是，黄仁勋与 Megaspeed 首席执行官的风波——该公司被指控向中国走私先进 AI 芯片——恰逢针对向服务中国用户的数据中心销售先进芯片的新限制出台。对于这些限制将对该公司的冲击程度，各方估计不一——英伟达空头的高估认为其数据中心收入中多达 20% 与中国相关，而投资银行研究人员预测，新规可能使明年销售额减少多达 660 亿美元。\n\n“根据我们的数据，就在几周前远程访问禁令实施时，按需市场确实出现了小幅下降，”Ornn 市场主管 Charlie Sheiner 表示。“但根据我们的数据，这是一次性下降。”\n\n关键在于，这一下降尚未对租赁价格的广泛指标产生影响。\n\n“事件发生已有几周，我们尚未看到证据表明存在任何形式的需求冲击，”SiliconData 研究主管 Steve Hou 表示。“这既来自我们的指数价格，也来自我与业内其他人的交流，”包括 SiliconData 的姊妹公司、算力经纪商 Compute Exchange。\n\nneocloud General Compute 首席执行官 Finn Puklowski 表示，即使推理提供商切断了与中国客户的关系，定价也未有太大变动。他估计大约有 1 GW 的总算力将回流到生态系统中——“很多，但在我看来不足以造成极端的供过于求，”他告诉 TechCrunch。\n\n根据 Ornn 的数据，如今一块英伟达 B200 芯片的每小时租用价格为 8.92 美元，而三个月前为 6.38 美元。SemiAnalysis 显示同期从 5.52 美元上涨至 6.62 美元——涨幅较小，但绝非需求崩溃。标普上周刚推出的 Platts 美国 GPU 算力价格指数显示，B200 目前的租用价格为每小时 8.24 美元。\n\n这些差异表明衡量碎片化算力市场的难度；大部分数据来自 neocloud，而非超大规模云厂商，后者往往通过长期合同而非短期租赁开展更多业务。\n\n尽管如此，租赁价格对英伟达至关重要，因为它们反映了云提供商多快能偿还为芯片融资的贷款方。例如，根据 Ornn 的数据，按照这些价格，B200 芯片的收入可以在约 9 个月内覆盖其采购成本。正是这类预测支撑了英伟达为其云客户提供兜底的决定；该公司已承诺最多 1180 亿美元用于为数据中心客户兜底，同时承诺如果某些 neocloud 无法产生足够收入，将最多购买 320 亿美元的算力。\n\n然而，一个倒计时正在上演：英伟达可以通过将原本可能最终服务中国用户的芯片转向其他客户来维持强劲销售。但目前尚不清楚这一积压能持续多久，尤其是考虑到有担忧认为未来几年交付的芯片将超过数据中心能够安装和运营的数量。如果英伟达最终生产或融资了过多无法产生收入的芯片，它将陷入困境。\n\n另一个挑战是租赁成本与 token 价格之间不断扩大的差距——随着 token 价格下降而租赁价格上涨，GPU 用户需要更多需求才能实现盈亏平衡。SiliconData 的 Hou 认为，过去一年 GPU 租赁价格的上涨速度超过了市场预期，他预计这一趋势将持续，并指出前沿实验室的 token 价格在经历了一个夏天的降价后已趋于稳定。\n\n不过，数据并非全然乐观：OpenRouter 和 Ramp 等试图衡量 AI 支出的机构发现，随着 token 价格下降，token 使用量增长放缓，支出水平冻结。行业押注于杰文斯悖论——即更高效的算力将带来总消费量的上升——但最新数据显示这一效应正在减弱。\n\nAI 布道者们并不担心。投资者 Leopold Aschenbrenner 今年夏天因重仓押注 AGI 而清盘了自己的对冲基金，如今凭借在 Anthropic IPO 中的大额头寸正在重建，他最近告诉支持者，他不同意市场的担忧，并预计随着“递归自我改进”（RSI）的经济效应显现，GPU 每小时租赁价格将达到数百美元。\n\n“投资者将现货价格上涨视为经典的大宗商品周期：算力今天稀缺，但市场很快将被芯片淹没，”Aschenbrenner 写道。“在这种观点下，固定的任务集合将被饱和，加上 token 效率上升，意味着租赁价格即将重置。我们认为 RSI 将持续并加速，推动现货价格继续上涨。”\n\n**Topics**\n\nAI"
+      }
+    ]
+  },
   "2026-12-03": {
     "reportDate": "2026-12-03",
     "overview": "今日核心动态集中在语音AI与智能体生态：Google发布Gemini 4 Live语音模型，响应速度提升三倍并新增主动视频分析能力；OpenAI将Dots智能体下放至ChatGPT Plus并扩展Salesforce集成；AWS首次将Anthropic Claude引入本地部署，企业AI基础设施竞争升温。同时，Nvidia CEO黄仁勋国会听证承认芯片流向中国，引发政策与安全关注。",
