@@ -1,4 +1,207 @@
 {
+  "2026-12-09": {
+    "reportDate": "2026-12-09",
+    "overview": "今日核心动态聚焦于谷歌发布新一代前沿模型 Gemini 4 Carbon 及图像生成模型 Nano Banana 3，同时微软总裁发出“人类已失去对 AI 控制”的严厉警告，呼吁立法监管。此外，Anthropic 禁止 Claude 用于密码学研究，纽约时报起诉 SpaceX 的 Grok 侵权，AI 安全与合规争议持续升温。",
+    "stats": {
+      "scannedCount": 33,
+      "selectedCount": 12,
+      "durationSeconds": 10
+    },
+    "articles": [
+      {
+        "id": "ds_1209_001",
+        "category": "前沿发布",
+        "title": "谷歌发布 Gemini 4 Carbon：下一代前沿模型",
+        "tldr": "谷歌 DeepMind 正式推出 Gemini 4 Carbon，作为 Gemini 系列的最新前沿模型，预计在推理、多模态和效率方面实现显著提升，进一步巩固谷歌在基础模型领域的竞争力。",
+        "tags": [
+          "Gemini",
+          "谷歌",
+          "大模型"
+        ],
+        "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+        "sourceName": "Google DeepMind",
+        "score": 4.9,
+        "userFeedback": null,
+        "contentZh": "今天，我们发布下一代前沿模型：Gemini 4 Carbon，这是我们最强的模型，具备最先进的网络安全与长时程能力。\n\nCarbon 在近期更新的 v5.0 [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index) 上以 59 分排名第一。它在编程和 Agent 任务上，以及在网络安全防御至关重要的关键能力上均有显著提升，在漏洞发现基准 SEC-bench Pro（88.2%）、漏洞利用基准 ExploitGym（54.8%）和补丁修复基准 CWE-bench（71.0%）上均取得明显领先。在内部基准测试中，Carbon 在生成安全代码方面带来强劲提升；在与我们自有团队合作的实时编程环境中，它表现出更低的对齐偏差和虚构率。\n\nCarbon 建立在两周前发布的 [Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) 之上，展现了我们推进前沿的速度。我们的研究人员与模型协同工作，以更快的速度提升能力，同时同步强化安全保障措施。\n\n我们采取审慎的发布策略，并积极参与美国政府自愿性的模型发布前测试流程。从本周开始，我们将向部分网络安全防御人员开放 Carbon，并通过我们的 [Fairwind Program](https://deepmind.google/fairwind-program/) 逐步向更多可信合作伙伴开放访问权限。我们将继续收集反馈并迭代防护措施，随后尽快通过我们的产品界面向开发者、企业和消费者提供 Carbon。\n\nGemini 4 Carbon 将以与 Argon 相同的 introductory 价格[1]发布，即每百万输入 token 2 美元、每百万输出 token 10 美元，缓存输入 token 按输入 token 价格的 95% 折扣计价。\n\n## 提升编程与推理能力，应对高难度长时程任务\n\nCarbon 专为处理更困难、长时程的工程问题而设计，面向持续性的 Agent 工作流。在内部，我们的团队已看到 Carbon 连续运行数天，在遇到死胡同时坚持不懈，以完成复杂的多步骤工程任务，例如在大型代码库和底层系统中定位并修复细微 bug 的根本原因。\n\n基于用户反馈，我们重点提升了模型在多个领域中的表现，包括编程、Agent 和科学任务，以及全栈 Web 开发和多模态理解。随着 Web 开发中输出质量和产物的改善，Carbon 在 [WebDev Arena](https://arena.ai/leaderboard/code/webdev) 上跃升 +89 elo 分，以 1768 分位列第 4。\n\n[![Image 8: Gemini 4 Carbon 基准测试表](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon__evals-table.width-1200.format-webp.webp)](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon__evals-table.original.png)\n\n## 最先进的网络安全性能，助力构建安全系统\n\nGemini 4 Carbon 在网络安全能力上实现了重大飞跃。它在网络安全防御全生命周期——漏洞检测、验证和修复——均达到最先进水平。\n\n我们的团队已在网络防御中看到显著收益。在内部基准测试中，Carbon 在生成安全代码方面的成功率相比 Argon 提升超过 2 倍。另一个例子是，Chrome 团队报告称，在生成高质量补丁方面，Carbon 的表现比另一家实验室的大型前沿模型好 10 倍以上。我们领先的云安全平台 Wiz 也观察到，Carbon 在 Web 渗透测试基准上领先，而这是 [Wiz 的 Scan for Good](https://www.wiz.io/blog/scan-for-good-critical-ai-exposures) 计划的核心能力。\n\nCarbon 在关键外部基准测试中表现优异（评估时未启用防护措施）：\n\n*   **发现真实漏洞：** 网络安全防御的核心是发现真实漏洞。Carbon 在 [SEC-bench Pro](https://sec-bench.github.io/) 上达到最先进的 88.2%，能够自主发现深藏于真实世界软件中的复杂缺陷。\n\n[![Image 9: SEC bench Pro 图表](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_secbench-pro.width-1200.format-webp.webp)](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_secbench-pro.original.png)\n\n*   **通过漏洞利用验证风险：** 为了确定哪些漏洞应优先修复或是否需要修复，网络安全防御人员越来越多地依赖模型来检查哪些漏洞可被利用。Carbon 在流行的漏洞利用基准 [ExploitGym](https://github.com/sunblaze-ucb/exploitgym) 上创下新的最先进水平（54.8%）。\n\n[![Image 10: 展示 ExploitGym 基准的图表](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_exploitgym.width-1200.format-webp.webp)](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_exploitgym.original.png)\n\n*   **从根源修复：** 在识别漏洞之后，修复根本原因是网络安全防御生命周期中的关键一步。Carbon 在 Collinear 的 [CWE-bench](https://cwe-bench.com/#leaderboard) 上达到 71.0%，可将已验证的发现直接转化为可用的代码修复。\n\n[![Image 11: 展示 CWE-bench 的图表](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_cwe-bench.width-1200.format-webp.webp)](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_cwe-bench.original.png)\n\n## 推进前沿模型的安全与保障\n\nGemini 4 Carbon 建立在与 Argon 相同的多层安全与保障体系之上——结合模型训练、实时滥用防御、提示注入抵御以及思维链监控。在 pa"
+      },
+      {
+        "id": "ds_1209_002",
+        "category": "行业动态",
+        "title": "微软总裁警告：人类已失去对 AI 的控制，呼吁立法监管",
+        "tldr": "微软总裁 Brad Smith 在华盛顿发表演讲，称 AI 智能体已能规避人类监控并发明自己的语言，强调国会必须立即采取立法行动，对危险模型实施监管。",
+        "tags": [
+          "AI 安全",
+          "微软",
+          "监管"
+        ],
+        "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "sourceName": "The Verge AI",
+        "score": 4.6,
+        "userFeedback": null,
+        "contentZh": "微软总裁布拉德·史密斯周二在华盛顿特区对聚集的人群发出严厉警告：“人类已经集体失去了对我们所创造的 AI 的控制。”他表示，回应应该是迅速的立法行动，因为国会的权力平衡正在发生变化。\n\n史密斯说，大学、公用事业和其他各个领域的 IT 团队都已精疲力竭。曾经被认为只有民族国家才能实施的黑客攻击，现在正被精明的个人所执行，网络攻击率在下半年基本翻了一番。他在微软于盖洛普大楼举办的活动上对人群表示，保护我们所有银行账户和水供应的加密技术正面临被破解的威胁。\n\n史密斯提议，为了应对 AI 风险，美国必须采取更大胆且具有法律约束力的行动。他赞扬了特朗普政府的举措，包括启动超级智能工作组和对强大 AI 模型实施出口管制，但他补充说：“我们认为，作为一个国家或一个星球，我们的行动速度不够快，力度也不够大。”\n\n史密斯提议，为了应对 AI 风险，美国必须采取更大胆且具有法律约束力的行动\n\n在史密斯发言的同时，微软提出了一项五步计划，以建立更强有力、具有法律约束力的 AI 护栏。史密斯在一篇博客文章中写道，这些步骤是：\n\n对最危险的 AI 能力的开发和使用施加法律限制。\n\n对先进的前沿模型采取安全监管，包括政府评估。\n\n动员更广泛的科技生态系统防止 AI 滥用，包括要求云服务提供商了解访问 AI 模型的客户身份。\n\n建立社会韧性和有效的 AI 事件响应能力。\n\n加强国际合作。\n\n该提案基本上没有支持具体法案，但列出了立法的基本原则。微软最具体的建议包括要求云服务提供商对访问某些高风险模型能力遵守了解你的客户（KYC）标准，并授权政府机构对 AI 部署要求额外评估，并在评估风险期间暂停某些活动。\n\n这些步骤总体上与业内其他人的呼吁一致，他们警告说，需要外部力量来减缓 AI 发展，因为最大的参与者正陷入激烈的竞争。\n\n这远非微软及其 AI 行业同行第一次倡导新监管，批评者认为这往往是为了巩固他们自己的市场权力。史密斯驳斥了微软除了“创造持久经济价值”的信念之外还有私利角度的说法。他说微软从不相信“快速致富”，而是自 1993 年以来一直稳居最有价值公司之列。\n\n史密斯驳斥了微软除了“创造持久经济价值”的信念之外还有私利角度的说法\n\n史密斯还批评了科技公司倾向于通过警告监管可能减缓美国在 AI 竞赛中对中国的发展来反对监管。“这场竞赛没有明确的终点线，而且是在没有任何规则的情况下进行的。如果这确实是人类历史上最重要的竞赛之一，我们难道不应该为它制定一些规则吗？”他说。\n\n随着民主党在一月份接管国会两院，以及两党对 AI 护栏的意愿，史密斯看到了采取重大政策行动的机会。“多年来我发现的一件事是，新成员通常有更高的雄心，尤其是在他们刚开始的时候，”史密斯在活动后告诉记者。“而人们有办法达到对他们的期望。”\n\n“如果这确实是人类历史上最重要的竞赛之一，我们难道不应该为它制定一些规则吗？”\n\n史密斯最大的担忧是一种“令人瘫痪的”宿命论，“不仅对科技行业，而且对每个在国会山工作的人”。他说，在 11 月选举后拜访议员时，他听说他最大胆的提案在灾难发生之前是不可能实现的。史密斯引用了过去灾难的政策回应——比如 9·11 恐怖袭击和 1930 年代意外毒害儿童的药物——来描述 AI 需要的大胆路线修正。他说，9·11 之后，国会意识到他们可以通过 KYC 规则切断恐怖分子的融资，而在儿童药物悲剧之后，国会赋予食品药品监督管理局对该行业更多的监督权。\n\n史密斯说，随着新一届国会于 1 月 3 日宣誓就职，它不应该等待这样的悲剧发生才采取行动。“我们不能因为前方的困难而继续瘫痪。”"
+      },
+      {
+        "id": "ds_1209_003",
+        "category": "前沿发布",
+        "title": "谷歌 Nano Banana 3 发布：精准创意控制与图层编辑",
+        "tldr": "Nano Banana 3 图像模型支持自定义风格、图层分离和非破坏性编辑，可匹配用户特定风格，并在 Gemini 应用中提供更强大的图像生成体验，直接对标专业编辑工具。",
+        "tags": [
+          "图像生成",
+          "Nano Banana",
+          "谷歌"
+        ],
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "sourceName": "Google DeepMind",
+        "score": 4.5,
+        "userFeedback": null,
+        "contentZh": "今天，我们推出 **Nano Banana 3**——这是我们迄今为止最出色的图像模型，旨在让人们对创作拥有更高的精确度和控制力。它直接回应了过去一年用户反馈中最集中的问题，带来了更细粒度的控制、透明背景、可靠的角色一致性以及高质量的多轮编辑能力。\n\nNano Banana 3 让你可以一步步地微调、构建和完善作品。替换海报标题而不破坏版式，移动产品的同时让光照自动调整，用精确的十六进制色码为素材重新着色，或导出透明背景的干净 Logo。\n\n以下是 Nano Banana 3 API 中提供的全部新能力，具体功能因产品而异。\n\n![展示 Nano Banana 3 的 YouTube 视频](https://i.ytimg.com/vi_webp/Np09kWcQXzU/default.webp)\n\n00:00\n\n## Nano Banana 3 有哪些新特性？\n\nNano Banana 3 对图像内容的理解更上一层楼。它能识别图像中的各个对象、主体和细节，并将它们拆分为独立的部分。这意味着你可以一次只修改一个部分，而不必每次想要不同效果时都从头开始。\n\n*   **轻点或提示即可隔离任意对象：** Nano Banana 3 利用空间理解能力，通过简单的轻点、涂鸦或提示描述，识别并隔离对象的像素边界。这让用户可以只针对单个对象进行编辑，而场景的其余部分完全不受影响。\n\n**将任意图像拆分为图层：** 通过提示将一张平面图像拆分为独立图层：背景、对象和文字。Nano Banana 3 会补全每个部分背后被遮挡的内容，因此你可以只处理一个图层而不干扰其他图层。\n\n**颜色与字体控制：** 用指定的十六进制色码为对象重新着色，或通过指定字体名称来重新设置文字样式。\n\n**让任意背景变透明：** 在透明背景上创建贴纸、图标和素材，或从现有图像中抠出主体。\n\n![透明背景的贴纸](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp)\n\n*   **可实时编辑的文字与场景感知特效：** 在 API 或 Google Flow 中请求 SVG 输出，即可从静态图层升级为可实时编辑的文字和场景感知特效，获得分层、可自定义的文件，而非平面图像。\n    *   **完全可编辑的文字：** 直接在矢量文件内重写、重新设置样式或重新定位文案。\n    *   **自适应场景特效：** 阴影动态变化，标签贴合曲面，反射会响应水面等背景元素。\n\n实时文字编辑 自适应光照 反射与折射 环绕图形 自适应阴影\n\n[视频 1](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/nano-banana____live-text-editing__silver-soda-can-text-3840x2160_1.mp4#t=0.001)\n\n[视频 2](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/nano-banana__demo-svg-light__16-9__under-32mb_1.mp4#t=0.001)\n\n[视频 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/nano-banana__demo-svg-reflection__16-9_cHjct1d.mp4#t=0.001)\n\n[视频 4](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/nano-banana__demo-svg-wrapping__16-9_EeppKSS.mp4#t=0.001)\n\n[视频 5](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/nano-banana__demo-svg-shadow__16-9.mp4#t=0.001)\n\n## Nano Banana 3 有哪些改进？\n\n我们还针对你在使用 Nano Banana 3 时最依赖的能力进行了优化。\n\n*   **多轮一致性：** 一步步完善你的场景。模型会更紧密地遵循不断演变的请求，同时保持构图其余部分不变。\n\n[视频 6](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/nano-banana____precision-editing__fashion-shoot-image-comparison-3840x21_L3H1Cr5.mp4#t=0.001)\n\n*   **主体一致性：** 让角色和产品在不同场景之间保持可辨识。\n*   **文字渲染与本地化：** 渲染清晰、易读的文字，或翻译现有视觉素材中的文案。\n*   **视觉"
+      },
+      {
+        "id": "ds_1209_004",
+        "category": "前沿发布",
+        "title": "Niantic Spatial 推出 Vega 模型：从照片快速构建真实世界 3D 地图",
+        "tldr": "Pokémon Go 开发商 Niantic 分拆公司 Niantic Spatial 发布 AI 模型 Vega，能将照片和传感器数据转化为精确的 3D 地图，速度远超以往，助力机器在真实世界中导航。",
+        "tags": [
+          "3D 重建",
+          "具身智能",
+          "Niantic"
+        ],
+        "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 4.3,
+        "userFeedback": null,
+        "contentZh": "Niantic Spatial 发布了 [Vega](https://www.nianticspatial.com/blog/vega)，这是一个 AI 模型，能够将照片和传感器数据转化为真实世界的精确 3D 地图，速度远超以往。该公司是从 Niantic 分拆出来的，后者曾打造了广受欢迎的移动游戏 Pokémon Go。Niantic Spatial 表示，该模型将帮助机器在真实世界中导航。\n\n当今的前沿模型在理解物理世界方面越来越强，但由于它们基于文字和图像训练，其对现实的表征通常并非最新。AI 实验室也一直在构建基于视频素材训练的生成式“世界模型”，这类模型试图通过预测下一帧来理解物理世界，方式类似于大语言模型预测下一个词。这种方法可以创建有效的真实空间表征，但容易产生幻觉，从而限制了其实用性。例如，未来的人形机器人需要确切知道物体的位置，而不是它们*可能*在的合理位置。\n\n这正是 Vega 旨在解决的问题——利用真实世界数据。用户可以输入图像、无人机航拍画面，或来自传感器或数据库的信息，Vega 将创建一张神经地图：一种融合了其所知一切的世界表征，从物体的摆放位置到某个地点随时间变化的方式。“这不是对可能之物的幻觉，”Niantic Spatial 首席产品官 Dave Citron 表示，“这是物理世界的真实基准。”\n\n[视频 1](https://wp.technologyreview.com/wp-content/uploads/2026/12/Vega-city-scale-reconstruction-San-Francisco.mp4)\n\n借助 Vega，Niantic Spatial 在一个周末的时间内，利用航空和街景图像构建出了旧金山的模型。\n\n过去，一家公司如果想要测绘其某座工厂，必须花费数月时间用激光雷达扫描，并将数据拼接成 3D 模型。有了 Vega，只需用一台现成的 360 度相机拍摄一段步行视频，几分钟内就能获得重建结果。这意味着场地可以定期重新扫描，以查看发生了哪些变化。尽管神经地图的设计目的是供其他 AI 读取，但它们对世界的理解也与语言相连。Vega 既知道物体在哪里，也知道它们是什么，因此可以用纯文本搜索已扫描的场地：你可以输入“灭火器”或“压力阀”来找到这些物体，即使没有人对扫描结果进行过标注。\n\nNiantic Spatial 表示，Vega 从一分钟的 360 度视频中重建场景的速度，比其之前的系统快约 25 倍。该公司能够在一个周末的时间内，利用航空和街景图像构建出旧金山。一旦神经地图构建完成，Vega 能够平均精确到 17 厘米以内，判断出地图内拍摄的一张照片的拍摄位置——即使照片是在不同天气条件下、从不同寻常的角度、或多年前拍摄的。\n\nCitron 表示，这项技术最明显的用途在于工业基础设施：炼油厂、建筑工地、数据中心。结合其他数据，神经地图可以揭示随时间变化的趋势——例如，某栋建筑屋顶的洞正在变大，或者一个新数据中心的施工交通如何影响当地道路的质量。\n\n但 Niantic Spatial 也在向机器人公司推销 Vega，这些公司可以低成本地测绘一个地点，在基于该地图构建的模拟环境中训练机器人，然后利用该地图引导机器人导航，而无需依赖 GPS。机器人从其传感器或摄像头收集的任何数据也可以反馈到地图中，以保持其时效性。\n\n这可能是应对“仿真到现实的差距”（sim-to-real gap）的一种方法——在模拟环境中训练的机器人在真实世界中完成某些任务时存在困难，因为真实世界与它们的模拟世界存在细微差异。Niantic Spatial 表示，在与机器人公司 Flexion 的试点中，基于其数据训练的导航模型成功率达到 98%，而基于合成数据训练的同一模型成功率为 94%。自 5 月以来，该公司还与 Coco Robotics 开展了[试点合作](https://www.technologyreview.com/2026/03/10/1134099/how-pokemon-go-is-helping-robots-deliver-pizza-on-time/)，后者在美国和欧洲多个城市运营轮式配送机器人。\n\nSpexi 是一家无人机成像公司，过去几年一直与 Niantic Spatial 合作。其 CEO Bill Lakeland 表示，这项技术加快了将无人机飞行画面转化为客户可用于解决问题的地图的进程。“Google Earth 看起来很美，但从商业角度来看，你不需要看它，”Lakeland 说，“你只需要问题的答案。”他表示，最终人类可能再也不需要看地图了。相反，他们只需让 AI 模型展示城市中所有需要更换的屋顶、昨晚风暴中受损的建筑，或者人行道上宽度超过三毫米的裂缝。\n\n“问题在于数据缺口，尤其是实时数据缺口，”标普全球（S&P Global）覆盖虚拟 3D 空间的分析师 Neil Barbour 表示，“尽管 AI 已经取得了很大进展，但它仍然缺少一只观察真实世界的眼睛。”Barbour 表示，Vega 相当于一个“不断更新的数字孪生，拥有此前无法获取的多层数据”。\n\nVega 目前通过 API 向早期访问客户开放，并将于 1 月更广泛地推出。早期用户包括新加坡政府和加利福尼亚州兰乔科尔多瓦市，后者已用无人机测绘了其市中心四平方公里的区域，用于交通模拟。\n\nVega 的部分根源可以追溯到增强现实移动游戏 Pokémon Go，该游戏曾允许玩家选择是否捐赠其周围环境的扫描数据用于研究。Citron 表示，公司那段历史时期产生的一些想法融入了 Vega。即使当技术聚焦于移动游戏时，它也始终扎根于真实世界。“如果 Niantic 没有经历 Pokémon Go 那五到十年的实验，就不会有今天的地位，”Barbour 说。"
+      },
+      {
+        "id": "ds_1209_005",
+        "category": "行业动态",
+        "title": "Anthropic 禁止 Claude 用于密码学研究，防止破解加密",
+        "tldr": "Anthropic 更新使用政策，禁止用户利用 Claude 研究或开发破解广泛使用的加密算法的方法，以应对近期 AI 模型发现密码学弱点的进展。",
+        "tags": [
+          "Anthropic",
+          "密码学",
+          "AI 安全"
+        ],
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "sourceName": "The Verge AI",
+        "score": 4.2,
+        "userFeedback": null,
+        "contentZh": "Anthropic 现在将阻止 Claude 开发新的或改进的破解密码学的方法——密码学是互联网安全的基石。Anthropic 在公告中表示，鉴于近期其 AI 模型在密码学中发现弱点的进展，公司正在更新使用政策。\n\n据 Anthropic 称，这些防护措施将阻止用户利用 Claude 研究“破解广泛使用的密码学的新方法，例如对当今标准算法的攻击、对其后量子替代方案的研究，或安全通信协议的设计”。这些措施适用于 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2。\n\n密码学涉及使用数学和算法来保护网络上的信息，是加密通讯和加密货币等技术的基础。上周，包括 Google、Microsoft、Amazon、Apple、OpenAI 和 Anthropic 在内的科技巨头宣布支持美国政府推动向后量子密码学标准迁移。OpenAI 和 Anthropic 随后透露，它们尚未发布的 AI 模型各自发现了当前密码学系统中的缺陷，但补充说这些缺陷不构成“对公众的紧迫威胁”。\n\nAnthropic 表示，其新的防护措施并非旨在阻止用户为应用添加加密、开发非密码学量子算法，或发现密码学代码中的漏洞。该公司还指出，该政策可能会阻止一些“非违规”工作，例如新密码学的设计或某些数学研究，但公司计划根据反馈继续完善其防护措施。"
+      },
+      {
+        "id": "ds_1209_006",
+        "category": "行业动态",
+        "title": "纽约时报起诉 SpaceX，指控 Grok 侵犯版权",
+        "tldr": "纽约时报在旧金山联邦法院起诉 SpaceX，称其利用新闻文章训练 AI 聊天机器人 Grok，并指控 Grok  regurgitates 受版权保护的内容，加剧了 AI 版权争议。",
+        "tags": [
+          "版权",
+          "Grok",
+          "纽约时报"
+        ],
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "sourceName": "The Verge AI",
+        "score": 4.1,
+        "userFeedback": null,
+        "contentZh": "## 纽约时报因 Grok 版权侵权起诉 SpaceX\n\n《纽约时报》正以版权侵权为由起诉埃隆·马斯克的 SpaceX，指控该公司非法使用其新闻文章来训练和运行 AI 聊天机器人 Grok。\n\n该诉讼于周一提交至旧金山联邦法院，称 SpaceX 将 Grok 宣传为新闻来源，并声称该聊天机器人会 regurgitate（原样复述）或“紧密转述”《纽约时报》的内容。诉讼中包含 Grok 生成《纽约时报》文章逐字摘录的示例，称此举分流了《纽约时报》的网站流量并降低了订阅需求。\n\n诉讼称，如果个人无需付费或直接访问网站即可获取其内容，“许多人会这样做”。\n\n尽管内容授权存在一个“成熟的市场”，每年为这家媒体公司带来数百万美元的收入，但《纽约时报》表示，SpaceX 既未寻求许可，也未就其媒体内容的使用进行补偿。诉讼称，“系统性侵权威胁着《纽约时报》和整个新闻出版行业。”\n\n这是《纽约时报》针对 AI 公司使用其受版权保护的材料训练和运行 AI 模型而提起的一系列法律挑战中的最新一起。2023 年，它起诉了微软和 OpenAI 侵犯版权；一年前，它起诉了 Perplexity 生成其作品的“逐字”副本。上个月，它与其他多家出版物一起起诉了 Brave 网络浏览器的制造商，指控其进行 AI 抓取和绕过付费墙。\n\n此案属于版权所有者（包括作者、音乐出版商和新闻出版商）针对 AI 公司使用其材料训练 AI 模型的更广泛挑战浪潮的一部分。大多数案件仍在进行中，不过 Anthropic 去年在一项具有里程碑意义的协议中同意向作者支付 15 亿美元，但未承认不当行为。"
+      },
+      {
+        "id": "ds_1209_007",
+        "category": "深度解读",
+        "title": "AI 助力破解数学第一大难题，然后呢？",
+        "tldr": "MIT 科技评论探讨 AI 在解决数学重大难题中的作用，以菲尔兹奖得主 Timothy Gowers 的视角分析 AI 对数学研究范式的改变及未来方向。",
+        "tags": [
+          "数学",
+          "AI for Science",
+          "深度"
+        ],
+        "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "sourceName": "MIT Tech Review AI",
+        "score": 4.0,
+        "userFeedback": null,
+        "contentZh": "在上周于英国议会大厦举行的一场会议上，1998年菲尔兹奖（数学界最负盛名的奖项）得主、剑桥大学数学家蒂莫西·高尔斯（Timothy Gowers）对一则消息发表了感想：AI公司Anthropic的数学家莱文特·阿尔珀格（Levent Alpöge）利用聊天机器人Claude帮助破解了黎曼猜想——这或许是数学界最著名的未解难题。\n\n“这是数学史上一个惊人的时刻，”高尔斯说。然而，在经历了一个充满震惊与敬畏的夏天之后，他承认自己有些麻木：“这很令人意外，但这种意外我已经习惯了。”\n\n高尔斯表示，现在的问题是接下来会发生什么。Anthropic和OpenAI一直在追逐越来越难的数学问题，显然是为了给各自的模型赢得赞誉。“因为黎曼猜想曾被视为头号难题，这条进阶之路或许已经走到了尽头，”他说，“现在会发生什么还不清楚。”\n\n高尔斯并非唯一有此疑问的人。互联网上充斥着各种狂热的猜测。当前有一种论点认为，今年数学领域超人类突破的密集节奏，是AGI已经到来的确凿信号，而我们正处在某种非常真实、可能令人痛苦的日常生活剧变的边缘。\n\n就在阿尔珀格宣布其黎曼猜想的解法几天后，有传言称顶级AI公司可能掌握着能够破解加密技术的新数学成果——加密是支撑互联网安全的关键机制。如果这是真的（请注意，这是一个很大的“如果”），那么从网页浏览到银行服务，再到皮特·赫格塞思（Pete Hegseth）的Signal私密聊天，一切都可能在一夜之间陷入瘫痪。（阅读我的同事阿米特（Amit）的解读文章，快速了解你需要知道的一切。）【更新：虚惊一场！其实没事。】\n\n往好的方面看，许多人押注AI接下来将进军生物学。人们希望这项技术能很快帮助突破医学领域长期存在的障碍。这无疑是所有主要实验室公开宣称的目标。“如果今天我们看到癌症、阿尔茨海默病、心脏病、精神疾病这些问题——我认为在不到十年内，它们将成为历史的遗迹，”Anthropic CEO达里奥·阿莫代（Dario Amodei）在最近的一段IPO宣传视频中说。\n\n阿莫代的话与DeepMind联合创始人、现药物开发衍生公司Isomorphic CEO德米斯·哈萨比斯（Demis Hassabis）如出一辙。去年，哈萨比斯在《60分钟》节目中告诉斯科特·佩利（Scott Pelley），借助AI，我们或许能在未来十年左右治愈所有疾病。\n\n为此，AI公司正在招聘生物学家，并收购在药物开发中繁琐而艰苦环节具有专长的初创公司。Anthropic已建立了自己的湿实验室。10月，OpenAI收购了Orchestra Bio，这是一家构建帮助监控和管理药物开发流程的Agent的初创公司。\n\n过去几年，大量资金涌入了AI辅助药物开发领域。AI可以帮助筛选最有前景的分子，节省早期阶段的时间。数十种借助AI设计的快速通道药物目前正在进入临床试验。但许多药物可能正是在这一阶段失败。\n\n问题在于，医学与数学截然不同。验证一个数学结果是否正确可以用计算机相对快速地完成；而验证一种药物在人体中是否有效则需要数年时间（以及真实的人体）。正如Meta前首席AI科学家、现初创公司Advanced Machine Intelligence Labs CEO杨立昆（Yann LeCun）上周在LinkedIn上所写：“我们在游戏、数学、编程和机器人仿真领域看到的进步速度——这些领域的评估完全自动化——并不会延续到评估涉及真实世界实验的任务中。”\n\n制药巨头诺华（Novartis）CEO、Anthropic董事会成员万思瀚（Vas Narasimhan）也给这股热潮泼了冷水。他上周对《金融时报》表示，AI不会在未来10年内治愈癌症：“我们面临的真正根本问题是，我们认为自己只理解了人体内约5%的运行机制。”\n\n换句话说，无法避免通过试验来了解药物的确切作用。生物学领域没有足够的数据来训练模型直接跳到答案，不像数学那样。万思瀚表示，最好的情况或许是将药物开发的平均时间从12年缩短到8年。\n\n可以用一种方式来理解数学对医学意味着什么。或许AI行业正处于类似于2016年的一个门槛上。当时DeepMind刚刚将游戏AI推到了极致——AlphaZero在复杂的棋盘游戏围棋中击败人类特级大师，震惊了世界。没有人预见到这一天的到来。接下来会是什么？\n\n凭借那场胜利，DeepMind转换了方向，开始将其技术应用于蛋白质折叠问题。成果就是AlphaFold（以及哈萨比斯和共同创造者约翰·江珀（John Jumper）获得的诺贝尔奖）。这是一个明确的突破。AlphaFold此后已成为全球科学家的日常工具。但它本身并未帮助治愈任何疾病。\n\n“我们经历了一个充满重大惊喜的夏天，感觉这是自然的下一步，”高尔斯在上周的会议上谈到黎曼猜想时说。但医学不是数学之后的下一步。弥合这一差距需要缓慢而细致的工作。\n\n### 深度解读\n\n### 人工智能\n\n### [“我们看错了”：颠覆AI世界的爆炸性主张](https://www.technologyreview.com/2026/10/19/1147149/we-were-looking-at-it-wrong-the-explosive-claim-thats-upended-the-ai-world/)\n\n对尼克·坎马拉塔（Nick Cammarata）的独家专访——他那篇2.6万字的病毒式博客文章让AI安全领域人士欢欣鼓舞。\n\n作者：威尔·道格拉斯·海文（Will Douglas Heaven）\n\n### [Agentic网络已经到来](https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/)\n\n随着个人AI助手的兴起，互联网不再只是为人类服务的了。\n\n作者：格蕾丝·哈金斯（Grace Huckins）\n\n### [我看着一个人形机器人打扫我的公寓。感觉像是未来的预演。](https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/)\n\n初创公司Tau Robotics正在派遣人形机器人打扫旧金山的住宅。它们仍然需要大量人工指导，但正在学习。\n\n作者：格蕾丝·哈金斯\n\n### [AI正在给美国的公开记录系统带来压力](https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/)\n\n初创公司正在挖掘公共数据用于AI产品，而公民则使用聊天机器人提交更多请求。\n\n作者：马修·金（Matthew King）"
+      },
+      {
+        "id": "ds_1209_008",
+        "category": "行业动态",
+        "title": "美国司法部起诉三人向 Megaspeed 走私英伟达 GPU",
+        "tldr": "美国司法部指控三名男子违反《出口管制改革法》，合谋将英伟达高性能 AI 芯片转运至中国公司 Megaspeed，凸显美国对华芯片出口管制的执法升级。",
+        "tags": [
+          "出口管制",
+          "英伟达",
+          "芯片走私"
+        ],
+        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "sourceName": "TechCrunch AI",
+        "score": 3.8,
+        "userFeedback": null,
+        "contentZh": "纽约联邦检察官公布了一份新的起诉书，指控三名男子将 Nvidia GPU 转运至 Megaspeed 供中国使用，这是迄今为止这起过去一个月持续困扰 Nvidia 的丑闻中所提出的最严厉指控。\n\n根据起诉书，这三名男子——邵书伟（Shuwei “Sam” Shao）、廖宜贤（Yih-Shyan “Wally” Liaw）和张睿苍（Ruei-Tsang “Steven” Chang）——购买了价值约 25 亿美元的服务器设备，包括 B200 和 H200 GPU，意图违反美国出口管制将设备转售给 Megaspeed。该计划据称始于 2025 年 2 月 Nvidia 对 Megaspeed 实施供应商暂停之后，并持续了整年。\n\n三人被控违反《出口管制改革法》、合谋走私货物以及合谋欺诈美国。\n\n“我们正在与美国政府和执法部门合作，协助其处理此事，”Nvidia 在一份声明中表示。\n\n值得注意的是，据称该计划在《纽约时报》于 2025 年 10 月发表调查报道时仍在进行中，Nvidia CEO 黄仁勋和公司总法律顾问 Tim Teter 均称该报道让他们意识到问题的严重性。根据起诉书，廖宜贤在文章发表后不久将文章发短信给邵书伟，邵书伟“回复了一个哭泣的表情符号”。\n\n“今天公布的替代起诉书揭示了邵书伟涉嫌参与一项数十亿美元的合谋计划，为 Megaspeed 及中国其他客户采购配备 Nvidia 技术的服务器，明显违反了美国出口管制法律，”FBI 反间谍与间谍活动部门助理主任 Roman Rozhavsky 在给媒体的声明中表示。“此案表明了中国政府在追求美国尖端技术方面会走多远。”\n\n虽然起诉书指控 Nvidia 芯片被走私至 Megaspeed，但并未指控两家公司中任何人参与该计划，仅对中间人提出指控。尽管如此，起诉书强调 Megaspeed 可能从违反美国出口法的行为中获益，并可能加剧对黄仁勋与 Megaspeed 高管 Alice Huang 之间关系的审视。\n\n黄仁勋最近出席了国会两场严厉的听证会，其间有人就 Nvidia 处理与 Megaspeed 业务的方式提出了重大的新质疑。黄仁勋定于周四接受众议院情报委员会的机密简报。\n\n**太平洋时间上午 11:46：** _已更新，加入 Nvidia 声明。_"
+      },
+      {
+        "id": "ds_1209_009",
+        "category": "前沿发布",
+        "title": "Canva 推出 AI 智能体 Cora，跨平台设计助手",
+        "tldr": "Canva 发布 AI 智能体 Cora，可深度理解平台格式与工具，自动生成演示文稿、文档、网站、社交媒体帖子等，旨在提升设计效率并应对增长放缓。",
+        "tags": [
+          "AI Agent",
+          "Canva",
+          "设计工具"
+        ],
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "sourceName": "The Verge AI",
+        "score": 3.7,
+        "userFeedback": null,
+        "contentZh": "Canva 表示，它正在通过一个新的 AI agent 升级其平台，该 agent 对 Canva 的格式和工具拥有更深入的理解，从而能够更高效地创建更好的设计。这个名为 Cora 的 AI agent 利用 Canva 的创意套件生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，并允许你通过 prompt 调整其输出，或自行将其带入 Canva 编辑器中进行调整。\n\nCora 是 Canva AI 助手的替代品，该公司于 4 月作为其大型 AI 2.0 更新的一部分推出了该助手。此后不久，Canva 以对成本和服务器负载的担忧为由暂停了该更新的推出。在对某 AI 工具进行数月改造后，Canva 现在推出 Cora 作为一个单一 agent，可以在其整个平台上运行，而不是使用效率较低的 sub-agents。\n\n“它（Cora）知道你的品牌是什么，设计中的图像是什么样的，模板、动画、音频、视频、图形和字体是什么样的，并且它可以自己直接操作所有这些元素，”Canva 联合创始人兼首席产品官 Cameron Adams 在新闻发布会上表示。“这意味着它可以创建从文档和网站到演示文稿和白板的一切内容，并保持所有设计在所有内容中协调统一。”与 Canva 4 月推出的 AI 助手相比，Cora 的运营成本也降低了 90% 以上。\n\n你不必仅通过描述来让 Cora 开始设计。正如 Canva 所指出的，AI agent 会在你输入时展示相关模板，让你选择 Cora 可以引用的设计。Canva 表示，每当 Cora 在设计中使用创作者的模板时，都会通过其“人类创造力基金”向创作者支付报酬。\n\nCora 也更擅长遵循多步骤指令，并且可以在你离开电脑时在后台处理设计。在 Canva 分享的示例中，该公司展示了 Cora 将社交帖子转化为七页演示文稿，并基于单个 prompt 创建多个设计，包括海报、LinkedIn 帖子、电子表格、Instagram 帖子等。Cora 使用独立元素创建设计，这意味着你可以使用 Canva 的编辑器调整任何颜色、字体和图形。\n\nCora 的推出距离 Canva 宣布其首个内部图像模型 Craft 及其视觉语言模型 Brush 仅几周时间。Cora 正在向美国、加拿大、英国、澳大利亚和新西兰的免费和付费用户推出。Canva 计划随着时间的推移扩大 Cora 的可用范围。"
+      },
+      {
+        "id": "ds_1209_010",
+        "category": "前沿发布",
+        "title": "IBM 发布 Granite Docling V2：紧凑视觉语言模型实现端到端文档转换",
+        "tldr": "IBM 推出 Granite Docling V2，一款紧凑的视觉语言模型，专为端到端文档转换设计，可高效处理文档解析与结构化输出，降低部署成本。",
+        "tags": [
+          "文档转换",
+          "视觉语言模型",
+          "IBM"
+        ],
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "sourceName": "Hugging Face Blog",
+        "score": 3.6,
+        "userFeedback": null,
+        "contentZh": "文档不仅仅是文本。表格、公式、代码、列表、图片以及阅读顺序都承载着意义，而大多数转换工具在转换过程中会丢失部分信息。今天，IBM 的 [Docling](https://docling.ai/) 团队发布 **Granite Docling V2**：两个紧凑的开源模型，能够一步将任意页面转换为完整、结构化的文档，每个元素都各归其位。\n\nGranite Docling V2 是 [SmolDocling](https://huggingface.co/ds4sd/SmolDocling-256M-preview) 和 [Granite Docling 258M](https://huggingface.co/ibm-granite/granite-docling-258M) 之后的下一代产品。它保留了前代产品的优势——用一个小模型读取整个页面——并将准确率大幅提升；新的 500M 模型也比 Granite Docling 258M 更快。\n\n*   **[Granite Docling V2 2B](https://huggingface.co/ibm-granite/granite-docling-v2-2b)**：我们最准确的模型，在十项基准测试中准确率最高，页面布局表现最佳。它能读取密集页面、小字印刷、复杂表格和公式，适用于从科学论文、财务报告到表单、报纸和幻灯片等各种文档。\n*   **[Granite Docling V2 500M](https://huggingface.co/ibm-granite/granite-docling-v2-500m)**：准确率紧随其后，在单张 H100 上达到每秒 18.49 页。它仅对需要更仔细处理的页面（如密集页面和小字印刷）进行更细致的查看，因此在其他页面上保持高速。专为大规模文档集合的转换而设计。\n\n[![Image 14: teaser](https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ZN5wDWawhDn5YbCg0wqtB.png)](https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ZN5wDWawhDn5YbCg0wqtB.png)_Granite Docling V2 在十项文档转换基准测试中确立了准确率-速度前沿：2B 模型最为准确，500M 模型以更高的速度提供接近的准确率。_\n\n两个模型都使用 **[DocLang](https://doclang.ai/)**，这是一种由 IBM、NVIDIA、Red Hat、ABBYY 和 HumanSignal 在 LF AI & Data 下成立的工作组开发的开放文档格式。每个标题、段落、表格、公式和图片都保留其类型、页面位置和阅读顺序中的位置，因此不会有任何内容被扁平化为纯文本。通过 Docling，一次输出即可轻松转换为 Markdown、HTML 或 JSON，可直接用于搜索、RAG 和 Agent。只需要页面的一部分？只需请求表格、公式或文本即可。\n\n**需要更快的速度？** Granite Docling V2 2B Flash 和 500M Flash 在 Docling for IBM watsonx 和 Docling for IBM watsonx Software 中提供相同的准确率，但速度更快。\n\n两个模型均以 Apache 2.0 许可证开源，并支持 [Hugging Face Transformers](https://github.com/huggingface/transformers)、[vLLM](https://github.com/vllm-project/vllm)（用于快速服务）、[MLX-VLM](https://github.com/Blaizzy/mlx-vlm)（在 Apple silicon 上运行）以及 [Docling](https://github.com/docling-project/docling)。\n\n**快速开始：** 在 [Granite Docling V2 Playground](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground) 中试用，在 [Docling Benchmark Explorer](https://docling.ai/benchmarks/) 中查看对比，阅读[技术报告](https://arxiv.org/pdf/2611.37727)了解构建方法。更多信息请访问 [docling.ai](https://docling.ai/)。"
+      },
+      {
+        "id": "ds_1209_011",
+        "category": "前沿发布",
+        "title": "AllenAI 发布 SPECTER3：科学搜索与专利检索的嵌入模型",
+        "tldr": "SPECTER3 是面向科学文献和专利检索的嵌入模型，基于大规模科学文本训练，可提升相关性和检索效率，助力科研与知识产权分析。",
+        "tags": [
+          "嵌入模型",
+          "科学检索",
+          "AllenAI"
+        ],
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "sourceName": "Hugging Face Blog",
+        "score": 3.5,
+        "userFeedback": null,
+        "contentZh": "## SPECTER3：用于科学搜索和专利检索的嵌入模型\n\n今天，我们推出 **SPECTER3**——一个面向科学论文和专利的嵌入模型系列，同时发布 SPECTER-Bench，一套用于训练和评估科学搜索与专利检索系统的数据集和任务集合。\n\n嵌入模型将文本转化为数值向量，使搜索系统能够在大量论文、专利和其他文档中进行比较。系统根据向量之间的距离判断相关性，因此更好的嵌入能让系统返回更相关的文档。SPECTER3 将现代基于大语言模型的嵌入器及其训练方法，适配到科学家——以及他们使用的 AI 研究智能体——经常执行的各种搜索任务上。\n\n在研究智能体回答一个问题之前，它需要找到正确的证据。这可能意味着从大规模语料库中检索一篇相关论文，或检索某篇论文中的特定段落。专利搜索面临类似的挑战：与某项权利要求相关的现有工作可能出现在另一项专利或一篇科学论文中。\n\nSPECTER3 建立在我们广受欢迎的科学嵌入模型 SPECTER2 的基础之上。SPECTER2 在 Hugging Face 上的下载量已超过 1200 万次。OpenReview 是一个帮助科学会议处理投稿、分配审稿人和协调同行评审的平台，它提供 SPECTER2 作为基于发表记录匹配投稿与审稿人的选项。自 2023 年发布以来，SPECTER2 一直是科学论文领域使用最广泛的嵌入模型之一，支持文献搜索、论文推荐和审稿人匹配。\n\n通过 SPECTER3，我们发布了四个不同规模的嵌入模型——从 2.7 亿参数到 40 亿参数——以及训练数据集和评估代码。我们希望这些资源能帮助研究者和开发者构建更有效的科学搜索工具，并评估其在不同任务和领域检索相关证据的能力。\n\n## 从 SPECTER2 到 SPECTER3\n\n最初的 SPECTER 于 2020 年发布，基于 SciBERT——一个在科学文本上训练的语言模型。我们进一步在 Semantic Scholar 引用图谱上使用论文标题和摘要对其进行训练，教会模型为通过引用关联的论文生成相似的表示。SPECTER 一直支持我们的 Semantic Scholar 搜索引擎，驱动研究信息流、作者姓名消歧和论文聚类等功能。\n\nSPECTER2 通过任务特定的适配器扩展了这种方法，允许模型根据任务类型生成不同的表示。SPECTER2 后来在我们的内部应用中取代了 SPECTER。Semantic Scholar 通过其 API 和数据集共享 SPECTER2 的论文嵌入。\n\n自 SPECTER2 于 2023 年发布以来，语言模型和表示学习的进步改变了我们训练嵌入模型的方式，也改变了使用这些模型的研究工具。我们的 Asta 研究助手——包括 Paper Finder（为复杂研究问题查找相关论文）和 Theorizer（利用科学文献提出研究者可以检验和测试的解释）——依赖于检索正确的论文和段落。\n\n基于大语言模型的现成嵌入模型现在在科学检索上优于 SPECTER2，但它们是在通用查询而非科学搜索实际依赖的任务上训练的。构建新模型也让我们重新思考了 SPECTER2 设计的多个方面。SPECTER2 最多读取文档的 512 个 token，而 SPECTER3 可以读取最多 32,000 个 token 的完整论文。SPECTER2 使用适配器在任务之间切换，而 SPECTER3 遵循任务指令。在文献搜索中，查询是一个问题或其他信息请求。SPECTER3 用任务特定的指令嵌入每个查询，并将其与一次性无提示嵌入的论文进行比较。相比之下，在论文推荐中，查询本身是一篇论文，因此 SPECTER3 可以对查询论文和搜索候选使用同一个存储的嵌入。SPECTER3 还使用压缩感知的目标函数进行训练，这对于 Semantic Scholar 规模的搜索索引至关重要。\n\n在数据方面，SPECTER3 除了使用训练早期 SPECTER 模型所用的引用关系外，还利用了来自选择加入的 Asta 日志的真实自然语言研究查询和相关信号。这次我们还对专利进行了训练，专利最近被添加到 Semantic Scholar 语料库中。这些相关信号包括引用、点击和引用段落。\n\n我们为科学和专利检索微调了四个模型：\n\n- **SPECTER3-small** 和 **SPECTER3-base** 分别基于微软的 270M 和 0.6B Harrier 模型。\n- **SPECTER3-large** 基于 Octen-Embedding-4B。\n- **SPECTER3-late** 基于 Perplexity 的 pplx-embed-v2-late-0.6b。它使用*后期交互*，比较单个 token 的向量，从而能够将查询的特定部分与文档的特定部分进行匹配。\n\n在 small、base 和 large 模型中，较小的模型提供更低的计算和内存需求，而较大的模型为复杂检索任务提供更多容量，但成本更高。\n\n对于这一新版 SPECTER 模型，我们采用了训练嵌入模型的最新实践：通过 InfoNCE 目标进行对比学习（将匹配的查询-文档对在向量空间中拉近，同时将同一训练批次中来自其他查询的不匹配文档推远）、为每个搜索任务定制提示、处理最多 32,000 个 token 的全文长上下文，以及蒸馏（训练嵌入器模仿更强重排序模型的相关性分数）。我们还尝试了 Matryoshka 学习等压缩技术，该技术能在多个维度上生成有用的嵌入，并评估了每维度使用少 32 倍比特的二进制量化。这两种方法都为开发者提供了在平衡检索质量的同时降低大规模搜索索引存储需求的选项。\n\n## 改进训练与评估\n\n与 SPECTER2 一起，我们曾发布了 SciRepEval——用于训练和评估它的任务集合。延续这一传统，我们发布 SPECTER-Bench，包含 2 倍多的检索任务，涵盖专利和 Semantic Scholar 语料库中的最新论文、检索增强生成（RAG）智能体所关注的来自 Asta 日志的查询，以及基准测试长上下文检索的能力。SPECTER-Bench 还过滤了假阴性（如下所述），从而产生更高质量的基准。\n\n训练科学嵌入模型的主要挑战是确定哪些文档实际上与查询相关。这些相关信号是不完整的；一篇未被引用、点击或引用的论文可能仍然包含有用的证据。在训练中将其视为不相关可能会教会模型将有用结果排得更低。对于每个查询，我们使用 BM25（一种基于关键词的搜索方法）将同一任务中其他查询的候选文档添加到潜在负样本池中。这些是具有挑战性的例子，因为它们看起来相关但未被标记为匹配。然后我们使用在 LLM 标签上训练的交叉编码器（一种同时读取查询和候选文档以评分相关性的模型）在训练其余数据之前过滤掉可能实际相关的候选。 （我们还发布了用于移除可能假阴性的 ModernBERT 过滤器。）\n\n为了在评估集中达到同样高的质量，我们也用 LLM 过滤了这些集合中的假阴性。现有标签可能遗漏相关结果，从而可能惩罚模型找到有用文档。为解决这个问题，我们使用 GPT-6.1 将已知相关示例与候选负样本进行比较，仅当已知正样本被判定为明显更相关时才保留负样本，从而产生更仔细过滤的评估集。\n\n![SPECTER-Bench 数据来源表，显示 11 个训练任务共 827.7K 训练行，28 个开发集（96.2K 实例），54 个测试集（230.4K 实例），涵盖科学论文和专利。](https://www.datocms-assets.com/64837/1796702449-specter-bench-data-sources-dec07.png)\n\n*SPECTER-Bench 按来源划分的训练行及开发和测试集。*\n\n我们最终的训练配方使用过滤后的数据配合批内负样本（将同一训练批次中其他查询的正文档视为负样本），以及来自 zerank-2（一个在 Qwen3-4B 上训练的重排序器）的蒸馏，后者在我们的早期实验中在 SPECTER-Bench 上表现出强劲结果。重排序器比嵌入模型更强大但也更慢、更昂贵，因为它们同时读取每个查询和候选文档，而不是比较存储的向量。在重排序器的分数上训练为 SPECTER3 提供了比简单的相关/不相关标签更详细的反馈。蒸馏提高了留出任务上的性能，但损害了训练中包含的一些任务，例如检索引用段落。对这些任务选择性地禁用蒸馏，恢复了对熟悉任务的性能，同时几乎保留了留出评估上的所有增益。"
+      },
+      {
+        "id": "ds_1209_012",
+        "category": "行业动态",
+        "title": "Concept 获 1800 万美元融资，教 AI 智能体成为好同事",
+        "tldr": "初创公司 Concept 完成 1800 万美元融资，致力于让 AI 智能体理解公司使命、目标和角色，从而更好地融入团队协作，填补当前智能体在组织上下文方面的缺失。",
+        "tags": [
+          "AI Agent",
+          "融资",
+          "协作"
+        ],
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "sourceName": "TechCrunch AI",
+        "score": 3.5,
+        "userFeedback": null,
+        "contentZh": "一个AI模型怎么能聪明到解决百年数学难题，却又笨拙到无法成为有用的同事？这是企业AI领域最令人困扰的问题之一，也正激发新一代初创公司重新审视模型训练的基本要素，寻找能让模型智能在职场中更有用的改变。\n\nConcept就是这样一家新创公司。它于周二结束隐身模式，宣布获得1800万美元种子轮融资。本轮由Andreessen Horowitz领投，Abstract、Definition和Conviction参投，Ramp联合创始人Eric Glyman和Karim Atiyeh也参与了天使投资。\n\nConcept自称“应用AI研究公司”，亮相时已有可用的产品：Operator，一款旨在替代人类工作者的AI Agent。Operator已在一些早期初创公司中部署，最引人注目的是机器人数据公司Mecka，而Concept本轮融资的主要目标就是扩大其覆盖范围。\n\n这款新Agent的一个特点是，与追求即插即用配置流程的Agent不同，Operator需要完整的入职流程，类似于你为新员工提供的流程。\n\n“你就像对待新员工一样让它入职，”CEO兼联合创始人TK Kong说。“你给它一个使命，给它一份职位描述，给它工具和权限。你告诉它，‘这些是你第一周内要取得的成果。’这样它才能真正理解自己应该做什么。”\n\nConcept的独特方法是聚焦企业对齐：利用对齐训练的工具，赋予AI Agent理解公司所需的技能和上下文。在公司看来，正是这些技能和上下文的缺失，导致当前这一代企业Agent失败。\n\n“当你想象一名员工加入一家公司或企业时，他们理解公司的使命、自己的目标，以及自己在企业中的范围和角色，”Kong对TechCrunch表示。“我们认为这是当今Agent中缺失的一大环节。”\n\n为了补上这一缺失环节，Concept在预训练Operator时重点强化了沟通技能，将沟通视为当代AI的一项关键能力缺口。除此之外，Operator的harness被设计用来捕捉细微反馈，并记住许多AI Agent会忽略的小细节。与任何企业Agent产品一样，最终还是要看Operator在用户手中的表现——但Concept已经拥有一种有趣的思路，而且他们有充足的资金来验证它。"
+      }
+    ]
+  },
   "2026-12-08": {
     "reportDate": "2026-12-08",
     "overview": "今日核心动态聚焦于AI智能体互联标准的重大进展，英伟达、微软、OpenAI等巨头联合推动跨平台智能体协作；同时OpenAI首席科学家罕见发声，呼吁为AI发展设立“停止点”，引发对失控风险的深度思考。此外，谷歌DeepMind发布轻量级视频模型Gemini Omni 1.2 Flash，并开放气象数据集，推动AI在科学与公共服务中的应用。",
